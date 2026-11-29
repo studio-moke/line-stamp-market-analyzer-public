@@ -1,93 +1,86 @@
 {
   "source": "Google Trends RSS JP",
-  "updatedAt": "2026-11-29T15:25:36.417060Z",
+  "updatedAt": "2026-11-29T23:45:12.381230Z",
   "current": [
     {
-      "title": "周東佑京",
+      "title": "小芝風花",
       "traffic": "200+",
       "news": [
-        "ソフトバンク・周東佑京が証言！ 柳田悠岐の意外な素顔「みんなが思ってる感じと違う」（スポニチアネックス）",
-        "【2026パ・回顧録】柳田悠岐がリーグ3位の打率.302！　3割は自身5年ぶり",
-        "「なぜ年俸1億円アップ？」柳田悠岐38歳“じつは引退よぎった”今年…ソフトバンクが最高評価、テレビに映らない“柳田の素顔”「打てない時期も…」（田尻耕太郎）"
+        "小芝風花 隅田川で長身イケメンとギュッ! 大河ドラマ“花魁役”から一転、新ドラマで挑む“ラブコメディ”（SmartFLASH）",
+        "塩﨑太智、小芝風花の彼氏役 “タン塩男”として『焼肉の女 綾門寺赤奈』出演決定【コメント全文】",
+        "塩﨑太智 TBS『焼肉の女 綾門寺赤奈』出演決定！"
       ]
     },
     {
-      "title": "滝澤夏央",
-      "traffic": "200+",
-      "news": [
-        "【プロ野球】滝澤夏央選手が契約更新「(来季も)結果を出せるよう頑張りたい」大幅アップの推定7200万円【新潟】",
-        "西武・滝沢「この体で」７２００万円更改 １６４センチの体での大幅昇給に胸張る",
-        "「うれしいですが、それ以上にこの身長で結果を出せることを見てもらえてよかった」西武・滝澤夏央が4000万円増の7200万円でサイン"
-      ]
-    },
-    {
-      "title": "sunderland vs spurs",
-      "traffic": "100+",
-      "news": [
-        "Tottenham predicted team vs Sunderland - Williams-Barnett, Bentancur and Maddison decisions made",
-        "Confirmed line-ups: Sunderland vs Spurs",
-        "Why Mateus Fernandes holds key to ending Tottenham's miserable streak vs Sunderland"
-      ]
-    },
-    {
-      "title": "佐野晶哉 出口夏希",
-      "traffic": "200+",
-      "news": [
-        "出口夏希 漢字間違えて照れ笑い",
-        "【 北村匠海 】タケミチ人形発見で「俺がいる！」 撮影中にスタッフが仕掛けた小道具に動揺",
-        "Aぇ! group佐野 ネタバレを恐れ…映画『君の話』公開記念舞台挨拶"
-      ]
-    },
-    {
-      "title": "デポルティーボ 対 バルセロナ",
-      "traffic": "2000+",
-      "news": [
-        "【11月30日】デポルティーボvsバルセロナのテレビ放送・ネット配信予定・視聴方法｜ラ・リーガ第14節",
-        "英語で会見を行うバルセロナ監督フリック「ビールを飲んだらスペイン語で話をするか？まず酒を飲まない」（GOAL）",
-        "バルセロナ、デポルティーボ戦へベルナル＆バルデの欠場が決定…"
-      ]
-    },
-    {
-      "title": "deportivo vs barcelona",
+      "title": "七ヶ宿町",
       "traffic": "500+",
       "news": [
-        "Deportivo La Coruña vs FC Barcelona en vivo: canales, streaming y horarios de LaLiga 2026/27 para México, Latinoamérica y USA",
-        "El Barça ya está en A Coruña para su partido contra el Depor",
-        "Deportivo - Barcelona en directo | Cubarsí y Olmo vuelven al once"
+        "2遺体 信じられないと男の勤務先",
+        "【独自】行方不明の高1女子が駅周辺を1人で歩く姿 誘拐容疑の男は事件翌日も仕事へ",
+        "宮城山中2人遺体 女子高校生を地理詳しい千葉県に呼び出しか"
       ]
     },
     {
-      "title": "フラム 対 ボーンマス",
+      "title": "ジャズ 対 サンズ",
+      "traffic": "100+",
+      "news": [
+        "Preview: Utah Jazz Host Phoenix Suns",
+        "Game Thread: Suns vs. Jazz",
+        "Game Preview: Suns Look to Snap Two-Game Skid Against Shorthanded Jazz"
+      ]
+    },
+    {
+      "title": "七崎ゆきのぶーちゃんねる",
+      "traffic": "100+",
+      "news": []
+    },
+    {
+      "title": "mlb",
       "traffic": "200+",
       "news": [
-        "試合プレビュー：フラム対ボーンマス、11月29日21:05：アウェイチームが絶好調。"
+        "Twins, versatile veteran Sosa agree to 2-year contract (source)",
+        "Twins To Sign Edmundo Sosa",
+        "5-Year Philadelphia Phillies Player Suddenly Signs With New Team During MLB Offseason"
       ]
     },
     {
-      "title": "トッテナム",
-      "traffic": "200+",
+      "title": "grizzlies vs lakers",
+      "traffic": "100+",
       "news": [
-        "復帰戦でハムストリング負傷し再離脱へ…トッテナム、FWサヴィオは年内残り試合を欠場か（サッカーキング）",
-        "トッテナムに痛手、デ・ゼルビ監督がサヴィオのクリスマス期間欠場を明言。ハムストリング負傷で離脱",
-        "クルゼフスキの先発は「とても近い」──デゼルビが代表での10番起用を評価、ベリヴァルは体調不良でサンダーランド戦は直前判断"
+        "Lakers Face Grizzlies in Memphis Without Major Injury Concerns",
+        "Lakers Grizzlies Basketball",
+        "Edey & Stewart's status for Grizzlies-Lakers: Injuries, Odds, How to Watch & Starters"
       ]
     },
     {
-      "title": "シントトロイデン",
-      "traffic": "200+",
-      "news": [
-        "【動画】【シントトロイデン】新川がUECL初ゴール！敵地スプリトで2-0の快勝 - スポーツナビ「シント＝トロイデン VV 」",
-        "欧州で19歳日本人が「まさに規格外」 敵地が静寂した瞬間…現地実況も唸った「圧巻の一撃」",
-        "「エグすぎる」「成長スピード凄いな」欧州カップ戦で”衝撃のミドル弾”！ 19歳日本人のパフォーマンスに脚光！「５大リーグ入りも夢じゃない」"
-      ]
-    },
-    {
-      "title": "情熱大陸",
+      "title": "子役",
       "traffic": "1000+",
       "news": [
-        "「それでも大丈夫ですか?」ヒコロヒー、一度断った『情熱大陸』の出演オファーを受けたワケ 完成した映像を見て思わず苦笑してしまった理由とは",
-        "寺谷節子・亜希子（山里料理店） | 情熱大陸",
-        "海潮音 ２０２６．１１．２９"
+        "子役事務所の副社長が不同意性交等の疑いで逮捕… 俳優の妻に災難がふりかかる 30日放送『妻を引退します』第9話【あらすじ】（オリコン）",
+        "妻を引退します 11月23日(月)放送分 第８話 不倫する夫への最後通告｜ドラマ｜見逃し無料配信はTVer！人気の動画見放題",
+        "犬飼貴丈“蓮也”が逮捕で朝日奈央“穂奈未”に新たな災難…そんな中、事務所に脱税の疑いで捜査が入る＜妻を引退します＞"
+      ]
+    },
+    {
+      "title": "xlgames",
+      "traffic": "200+",
+      "news": [
+        "XL Games、「ArcheAge Chronicles」の売上が期待を下回り、大規模な再編を計画 閉鎖も排除せず",
+        "制作費約120億円の『アーキエイジ クロニクルズ』発売10日間で約10万本を販売するも開発元は廃業の可能性まで視野に",
+        "XLGames faces ‘extensive restructuring’ and possible closure as ArcheAge Chronicles sales fall short"
+      ]
+    },
+    {
+      "title": "北條史也",
+      "traffic": "200+",
+      "news": []
+    },
+    {
+      "title": "退職",
+      "traffic": "200+",
+      "news": [
+        "「結婚したら退職ね～」育休も許されない古い保育園で、お局先生からの嫌がらせと保護者の距離感に追い詰められた新人保育士【漫画】",
+        "「結婚したら退職ね〜」育休も許されない古い保育園で、お局先生からの嫌がらせと保護者の距離感に追い詰められた新人保育士【漫画】"
       ]
     }
   ],
@@ -24588,6 +24581,92 @@
             "「それでも大丈夫ですか?」ヒコロヒー、一度断った『情熱大陸』の出演オファーを受けたワケ 完成した映像を見て思わず苦笑してしまった理由とは",
             "寺谷節子・亜希子（山里料理店） | 情熱大陸",
             "海潮音 ２０２６．１１．２９"
+          ]
+        }
+      ]
+    },
+    {
+      "capturedAt": "2026-11-29T23:45:12.381230Z",
+      "items": [
+        {
+          "title": "小芝風花",
+          "traffic": "200+",
+          "news": [
+            "小芝風花 隅田川で長身イケメンとギュッ! 大河ドラマ“花魁役”から一転、新ドラマで挑む“ラブコメディ”（SmartFLASH）",
+            "塩﨑太智、小芝風花の彼氏役 “タン塩男”として『焼肉の女 綾門寺赤奈』出演決定【コメント全文】",
+            "塩﨑太智 TBS『焼肉の女 綾門寺赤奈』出演決定！"
+          ]
+        },
+        {
+          "title": "七ヶ宿町",
+          "traffic": "500+",
+          "news": [
+            "2遺体 信じられないと男の勤務先",
+            "【独自】行方不明の高1女子が駅周辺を1人で歩く姿 誘拐容疑の男は事件翌日も仕事へ",
+            "宮城山中2人遺体 女子高校生を地理詳しい千葉県に呼び出しか"
+          ]
+        },
+        {
+          "title": "ジャズ 対 サンズ",
+          "traffic": "100+",
+          "news": [
+            "Preview: Utah Jazz Host Phoenix Suns",
+            "Game Thread: Suns vs. Jazz",
+            "Game Preview: Suns Look to Snap Two-Game Skid Against Shorthanded Jazz"
+          ]
+        },
+        {
+          "title": "七崎ゆきのぶーちゃんねる",
+          "traffic": "100+",
+          "news": []
+        },
+        {
+          "title": "mlb",
+          "traffic": "200+",
+          "news": [
+            "Twins, versatile veteran Sosa agree to 2-year contract (source)",
+            "Twins To Sign Edmundo Sosa",
+            "5-Year Philadelphia Phillies Player Suddenly Signs With New Team During MLB Offseason"
+          ]
+        },
+        {
+          "title": "grizzlies vs lakers",
+          "traffic": "100+",
+          "news": [
+            "Lakers Face Grizzlies in Memphis Without Major Injury Concerns",
+            "Lakers Grizzlies Basketball",
+            "Edey & Stewart's status for Grizzlies-Lakers: Injuries, Odds, How to Watch & Starters"
+          ]
+        },
+        {
+          "title": "子役",
+          "traffic": "1000+",
+          "news": [
+            "子役事務所の副社長が不同意性交等の疑いで逮捕… 俳優の妻に災難がふりかかる 30日放送『妻を引退します』第9話【あらすじ】（オリコン）",
+            "妻を引退します 11月23日(月)放送分 第８話 不倫する夫への最後通告｜ドラマ｜見逃し無料配信はTVer！人気の動画見放題",
+            "犬飼貴丈“蓮也”が逮捕で朝日奈央“穂奈未”に新たな災難…そんな中、事務所に脱税の疑いで捜査が入る＜妻を引退します＞"
+          ]
+        },
+        {
+          "title": "xlgames",
+          "traffic": "200+",
+          "news": [
+            "XL Games、「ArcheAge Chronicles」の売上が期待を下回り、大規模な再編を計画 閉鎖も排除せず",
+            "制作費約120億円の『アーキエイジ クロニクルズ』発売10日間で約10万本を販売するも開発元は廃業の可能性まで視野に",
+            "XLGames faces ‘extensive restructuring’ and possible closure as ArcheAge Chronicles sales fall short"
+          ]
+        },
+        {
+          "title": "北條史也",
+          "traffic": "200+",
+          "news": []
+        },
+        {
+          "title": "退職",
+          "traffic": "200+",
+          "news": [
+            "「結婚したら退職ね～」育休も許されない古い保育園で、お局先生からの嫌がらせと保護者の距離感に追い詰められた新人保育士【漫画】",
+            "「結婚したら退職ね〜」育休も許されない古い保育園で、お局先生からの嫌がらせと保護者の距離感に追い詰められた新人保育士【漫画】"
           ]
         }
       ]
