@@ -1,627 +1,852 @@
 {
-  "generatedAt": "2026-11-30T00:03:21.074Z",
+  "generatedAt": "2026-12-01T08:30:03.463Z",
   "analysisVersion": 3,
   "metrics": {
     "取得": 108,
     "分析採用": 91,
     "除外": 17,
-    "特徴量": 24,
-    "共起パターン": 17,
-    "企画候補": 24
+    "特徴量": 26,
+    "共起パターン": 19,
+    "企画候補": 30
   },
   "topAction": {
     "names": [
       "笑わせる",
       "催促",
-      "夫婦",
-      "毒舌",
+      "仕事関係",
+      "仕事",
+      "無気力",
       "シュール",
-      "タメ口",
-      "猫",
-      "照れ"
+      "敬語",
+      "猫"
     ],
-    "score": 56,
-    "verdict": "保留",
-    "target": "夫婦向け",
-    "value": "夫婦との会話で「笑わせる」を満たしながら、催促を自然に送れる",
+    "score": 63,
+    "verdict": "小さく検証",
+    "target": "仕事関係向け",
+    "value": "仕事関係との会話で「笑わせる」を満たしながら、催促を自然に送れる",
     "dimensions": [
       {
         "axis": "心理欲求",
         "value": "笑わせる",
-        "strength": 24,
-        "opportunity": 59,
+        "strength": 32,
+        "opportunity": 67,
         "inferred": false
       },
       {
         "axis": "会話機能",
         "value": "催促",
-        "strength": 31,
-        "opportunity": 71,
+        "strength": 34,
+        "opportunity": 70,
         "inferred": false
       },
       {
         "axis": "関係性",
-        "value": "夫婦",
-        "strength": 21,
-        "opportunity": 59,
+        "value": "仕事関係",
+        "strength": 24,
+        "opportunity": 63,
+        "inferred": false
+      },
+      {
+        "axis": "利用場面",
+        "value": "仕事",
+        "strength": 24,
+        "opportunity": 63,
         "inferred": false
       },
       {
         "axis": "人格",
-        "value": "毒舌",
-        "strength": 13,
-        "opportunity": 50,
+        "value": "無気力",
+        "strength": 24,
+        "opportunity": 62,
         "inferred": false
       },
       {
         "axis": "表現",
         "value": "シュール",
-        "strength": 24,
-        "opportunity": 59,
+        "strength": 32,
+        "opportunity": 67,
         "inferred": false
       },
       {
         "axis": "言葉の温度",
-        "value": "タメ口",
-        "strength": 31,
-        "opportunity": 70,
+        "value": "敬語",
+        "strength": 30,
+        "opportunity": 61,
         "inferred": false
       },
       {
         "axis": "主体",
         "value": "猫",
-        "strength": 49,
-        "opportunity": 61,
-        "inferred": false
-      },
-      {
-        "axis": "感情",
-        "value": "照れ",
-        "strength": 20,
-        "opportunity": 54,
+        "strength": 62,
+        "opportunity": 68,
         "inferred": false
       }
     ],
-    "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:笑わせる。会話機能:催促。関係性:夫婦。補助特徴:人格:毒舌、表現:シュール、言葉の温度:タメ口、主体:猫、感情:照れ。市場スコア:56。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+    "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:笑わせる。会話機能:催促。関係性:仕事関係。補助特徴:利用場面:仕事、人格:無気力、表現:シュール、言葉の温度:敬語、主体:猫。市場スコア:63。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
   },
   "plans": [
     {
       "names": [
         "笑わせる",
         "催促",
-        "夫婦",
-        "毒舌",
+        "仕事関係",
+        "仕事",
+        "無気力",
         "シュール",
-        "タメ口",
-        "猫",
-        "照れ"
+        "敬語",
+        "猫"
       ],
-      "score": 56,
-      "verdict": "保留",
-      "target": "夫婦向け",
-      "value": "夫婦との会話で「笑わせる」を満たしながら、催促を自然に送れる",
+      "score": 63,
+      "verdict": "小さく検証",
+      "target": "仕事関係向け",
+      "value": "仕事関係との会話で「笑わせる」を満たしながら、催促を自然に送れる",
       "dimensions": [
         {
           "axis": "心理欲求",
           "value": "笑わせる",
-          "strength": 24,
-          "opportunity": 59,
+          "strength": 32,
+          "opportunity": 67,
           "inferred": false
         },
         {
           "axis": "会話機能",
           "value": "催促",
-          "strength": 31,
-          "opportunity": 71,
+          "strength": 34,
+          "opportunity": 70,
           "inferred": false
         },
         {
           "axis": "関係性",
-          "value": "夫婦",
-          "strength": 21,
-          "opportunity": 59,
+          "value": "仕事関係",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "利用場面",
+          "value": "仕事",
+          "strength": 24,
+          "opportunity": 63,
           "inferred": false
         },
         {
           "axis": "人格",
-          "value": "毒舌",
-          "strength": 13,
-          "opportunity": 50,
+          "value": "無気力",
+          "strength": 24,
+          "opportunity": 62,
           "inferred": false
         },
         {
           "axis": "表現",
           "value": "シュール",
-          "strength": 24,
-          "opportunity": 59,
+          "strength": 32,
+          "opportunity": 67,
           "inferred": false
         },
         {
           "axis": "言葉の温度",
-          "value": "タメ口",
-          "strength": 31,
-          "opportunity": 70,
+          "value": "敬語",
+          "strength": 30,
+          "opportunity": 61,
           "inferred": false
         },
         {
           "axis": "主体",
           "value": "猫",
-          "strength": 49,
-          "opportunity": 61,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "照れ",
-          "strength": 20,
-          "opportunity": 54,
+          "strength": 62,
+          "opportunity": 68,
           "inferred": false
         }
       ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:笑わせる。会話機能:催促。関係性:夫婦。補助特徴:人格:毒舌、表現:シュール、言葉の温度:タメ口、主体:猫、感情:照れ。市場スコア:56。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:笑わせる。会話機能:催促。関係性:仕事関係。補助特徴:利用場面:仕事、人格:無気力、表現:シュール、言葉の温度:敬語、主体:猫。市場スコア:63。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
     },
     {
       "names": [
         "笑わせる",
         "催促",
         "恋人",
-        "毒舌",
+        "仕事",
+        "世話焼き",
         "シュール",
         "やさしい",
-        "食べ物",
-        "照れ"
+        "食べ物"
       ],
-      "score": 56,
-      "verdict": "保留",
+      "score": 63,
+      "verdict": "小さく検証",
       "target": "恋人向け",
       "value": "恋人との会話で「笑わせる」を満たしながら、催促を自然に送れる",
       "dimensions": [
         {
           "axis": "心理欲求",
           "value": "笑わせる",
-          "strength": 24,
-          "opportunity": 59,
+          "strength": 32,
+          "opportunity": 67,
           "inferred": false
         },
         {
           "axis": "会話機能",
           "value": "催促",
-          "strength": 31,
-          "opportunity": 71,
+          "strength": 34,
+          "opportunity": 70,
           "inferred": false
         },
         {
           "axis": "関係性",
           "value": "恋人",
-          "strength": 14,
-          "opportunity": 51,
+          "strength": 12,
+          "opportunity": 48,
           "inferred": false
         },
         {
-          "axis": "人格",
-          "value": "毒舌",
-          "strength": 13,
-          "opportunity": 50,
-          "inferred": false
-        },
-        {
-          "axis": "表現",
-          "value": "シュール",
-          "strength": 24,
-          "opportunity": 59,
-          "inferred": false
-        },
-        {
-          "axis": "言葉の温度",
-          "value": "やさしい",
-          "strength": 34,
-          "opportunity": 66,
-          "inferred": false
-        },
-        {
-          "axis": "主体",
-          "value": "食べ物",
-          "strength": 52,
-          "opportunity": 74,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "照れ",
-          "strength": 20,
-          "opportunity": 54,
-          "inferred": false
-        }
-      ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:笑わせる。会話機能:催促。関係性:恋人。補助特徴:人格:毒舌、表現:シュール、言葉の温度:やさしい、主体:食べ物、感情:照れ。市場スコア:56。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
-    },
-    {
-      "names": [
-        "角を立てない",
-        "催促",
-        "恋人",
-        "世話焼き",
-        "かわいい",
-        "敬語",
-        "うさぎ",
-        "嫉妬"
-      ],
-      "score": 51,
-      "verdict": "保留",
-      "target": "恋人向け",
-      "value": "恋人との会話で「角を立てない」を満たしながら、催促を自然に送れる",
-      "dimensions": [
-        {
-          "axis": "心理欲求",
-          "value": "角を立てない",
-          "strength": 34,
-          "opportunity": 66,
-          "inferred": false
-        },
-        {
-          "axis": "会話機能",
-          "value": "催促",
-          "strength": 31,
-          "opportunity": 71,
-          "inferred": false
-        },
-        {
-          "axis": "関係性",
-          "value": "恋人",
-          "strength": 14,
-          "opportunity": 51,
-          "inferred": false
-        },
-        {
-          "axis": "人格",
-          "value": "世話焼き",
+          "axis": "利用場面",
+          "value": "仕事",
           "strength": 24,
           "opportunity": 63,
           "inferred": false
         },
         {
+          "axis": "人格",
+          "value": "世話焼き",
+          "strength": 30,
+          "opportunity": 69,
+          "inferred": false
+        },
+        {
+          "axis": "表現",
+          "value": "シュール",
+          "strength": 32,
+          "opportunity": 67,
+          "inferred": false
+        },
+        {
+          "axis": "言葉の温度",
+          "value": "やさしい",
+          "strength": 43,
+          "opportunity": 68,
+          "inferred": false
+        },
+        {
+          "axis": "主体",
+          "value": "食べ物",
+          "strength": 63,
+          "opportunity": 60,
+          "inferred": false
+        }
+      ],
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:笑わせる。会話機能:催促。関係性:恋人。補助特徴:利用場面:仕事、人格:世話焼き、表現:シュール、言葉の温度:やさしい、主体:食べ物。市場スコア:63。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+    },
+    {
+      "names": [
+        "角を立てない",
+        "催促",
+        "仕事関係",
+        "仕事",
+        "世話焼き",
+        "かわいい",
+        "やさしい",
+        "食べ物"
+      ],
+      "score": 59,
+      "verdict": "保留",
+      "target": "仕事関係向け",
+      "value": "仕事関係との会話で「角を立てない」を満たしながら、催促を自然に送れる",
+      "dimensions": [
+        {
+          "axis": "心理欲求",
+          "value": "角を立てない",
+          "strength": 36,
+          "opportunity": 64,
+          "inferred": false
+        },
+        {
+          "axis": "会話機能",
+          "value": "催促",
+          "strength": 34,
+          "opportunity": 70,
+          "inferred": false
+        },
+        {
+          "axis": "関係性",
+          "value": "仕事関係",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "利用場面",
+          "value": "仕事",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "人格",
+          "value": "世話焼き",
+          "strength": 30,
+          "opportunity": 69,
+          "inferred": false
+        },
+        {
           "axis": "表現",
           "value": "かわいい",
-          "strength": 41,
+          "strength": 40,
+          "opportunity": 64,
+          "inferred": false
+        },
+        {
+          "axis": "言葉の温度",
+          "value": "やさしい",
+          "strength": 43,
+          "opportunity": 68,
+          "inferred": false
+        },
+        {
+          "axis": "主体",
+          "value": "食べ物",
+          "strength": 63,
+          "opportunity": 60,
+          "inferred": false
+        }
+      ],
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:角を立てない。会話機能:催促。関係性:仕事関係。補助特徴:利用場面:仕事、人格:世話焼き、表現:かわいい、言葉の温度:やさしい、主体:食べ物。市場スコア:59。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+    },
+    {
+      "names": [
+        "労う",
+        "催促",
+        "家族",
+        "仕事",
+        "世話焼き",
+        "シュール",
+        "やさしい",
+        "食べ物"
+      ],
+      "score": 55,
+      "verdict": "保留",
+      "target": "家族向け",
+      "value": "家族との会話で「労う」を満たしながら、催促を自然に送れる",
+      "dimensions": [
+        {
+          "axis": "心理欲求",
+          "value": "労う",
+          "strength": 28,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "会話機能",
+          "value": "催促",
+          "strength": 34,
           "opportunity": 70,
+          "inferred": false
+        },
+        {
+          "axis": "関係性",
+          "value": "家族",
+          "strength": 12,
+          "opportunity": 48,
+          "inferred": false
+        },
+        {
+          "axis": "利用場面",
+          "value": "仕事",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "人格",
+          "value": "世話焼き",
+          "strength": 30,
+          "opportunity": 69,
+          "inferred": false
+        },
+        {
+          "axis": "表現",
+          "value": "シュール",
+          "strength": 32,
+          "opportunity": 67,
+          "inferred": false
+        },
+        {
+          "axis": "言葉の温度",
+          "value": "やさしい",
+          "strength": 43,
+          "opportunity": 68,
+          "inferred": false
+        },
+        {
+          "axis": "主体",
+          "value": "食べ物",
+          "strength": 63,
+          "opportunity": 60,
+          "inferred": false
+        }
+      ],
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:労う。会話機能:催促。関係性:家族。補助特徴:利用場面:仕事、人格:世話焼き、表現:シュール、言葉の温度:やさしい、主体:食べ物。市場スコア:55。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+    },
+    {
+      "names": [
+        "距離を縮める",
+        "催促",
+        "仕事関係",
+        "仕事",
+        "世話焼き",
+        "シュール",
+        "やさしい",
+        "食べ物"
+      ],
+      "score": 55,
+      "verdict": "保留",
+      "target": "仕事関係向け",
+      "value": "仕事関係との会話で「距離を縮める」を満たしながら、催促を自然に送れる",
+      "dimensions": [
+        {
+          "axis": "心理欲求",
+          "value": "距離を縮める",
+          "strength": 12,
+          "opportunity": 48,
+          "inferred": false
+        },
+        {
+          "axis": "会話機能",
+          "value": "催促",
+          "strength": 34,
+          "opportunity": 70,
+          "inferred": false
+        },
+        {
+          "axis": "関係性",
+          "value": "仕事関係",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "利用場面",
+          "value": "仕事",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "人格",
+          "value": "世話焼き",
+          "strength": 30,
+          "opportunity": 69,
+          "inferred": false
+        },
+        {
+          "axis": "表現",
+          "value": "シュール",
+          "strength": 32,
+          "opportunity": 67,
+          "inferred": false
+        },
+        {
+          "axis": "言葉の温度",
+          "value": "やさしい",
+          "strength": 43,
+          "opportunity": 68,
+          "inferred": false
+        },
+        {
+          "axis": "主体",
+          "value": "食べ物",
+          "strength": 63,
+          "opportunity": 60,
+          "inferred": false
+        }
+      ],
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:距離を縮める。会話機能:催促。関係性:仕事関係。補助特徴:利用場面:仕事、人格:世話焼き、表現:シュール、言葉の温度:やさしい、主体:食べ物。市場スコア:55。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+    },
+    {
+      "names": [
+        "角を立てない",
+        "催促",
+        "家族",
+        "仕事",
+        "無気力",
+        "シュール",
+        "敬語",
+        "猫"
+      ],
+      "score": 54,
+      "verdict": "保留",
+      "target": "家族向け",
+      "value": "家族との会話で「角を立てない」を満たしながら、催促を自然に送れる",
+      "dimensions": [
+        {
+          "axis": "心理欲求",
+          "value": "角を立てない",
+          "strength": 36,
+          "opportunity": 64,
+          "inferred": false
+        },
+        {
+          "axis": "会話機能",
+          "value": "催促",
+          "strength": 34,
+          "opportunity": 70,
+          "inferred": false
+        },
+        {
+          "axis": "関係性",
+          "value": "家族",
+          "strength": 12,
+          "opportunity": 48,
+          "inferred": false
+        },
+        {
+          "axis": "利用場面",
+          "value": "仕事",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "人格",
+          "value": "無気力",
+          "strength": 24,
+          "opportunity": 62,
+          "inferred": false
+        },
+        {
+          "axis": "表現",
+          "value": "シュール",
+          "strength": 32,
+          "opportunity": 67,
           "inferred": false
         },
         {
           "axis": "言葉の温度",
           "value": "敬語",
           "strength": 30,
-          "opportunity": 65,
+          "opportunity": 61,
           "inferred": false
         },
         {
           "axis": "主体",
-          "value": "うさぎ",
-          "strength": 28,
-          "opportunity": 59,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "嫉妬",
-          "strength": 24,
-          "opportunity": 62,
+          "value": "猫",
+          "strength": 62,
+          "opportunity": 68,
           "inferred": false
         }
       ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:角を立てない。会話機能:催促。関係性:恋人。補助特徴:人格:世話焼き、表現:かわいい、言葉の温度:敬語、主体:うさぎ、感情:嫉妬。市場スコア:51。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:角を立てない。会話機能:催促。関係性:家族。補助特徴:利用場面:仕事、人格:無気力、表現:シュール、言葉の温度:敬語、主体:猫。市場スコア:54。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
     },
     {
       "names": [
-        "角を立てない",
-        "催促",
-        "夫婦",
-        "世話焼き",
-        "かわいい",
-        "やさしい",
-        "食べ物",
-        "嫉妬"
-      ],
-      "score": 50,
-      "verdict": "保留",
-      "target": "夫婦向け",
-      "value": "夫婦との会話で「角を立てない」を満たしながら、催促を自然に送れる",
-      "dimensions": [
-        {
-          "axis": "心理欲求",
-          "value": "角を立てない",
-          "strength": 34,
-          "opportunity": 66,
-          "inferred": false
-        },
-        {
-          "axis": "会話機能",
-          "value": "催促",
-          "strength": 31,
-          "opportunity": 71,
-          "inferred": false
-        },
-        {
-          "axis": "関係性",
-          "value": "夫婦",
-          "strength": 21,
-          "opportunity": 59,
-          "inferred": false
-        },
-        {
-          "axis": "人格",
-          "value": "世話焼き",
-          "strength": 24,
-          "opportunity": 63,
-          "inferred": false
-        },
-        {
-          "axis": "表現",
-          "value": "かわいい",
-          "strength": 41,
-          "opportunity": 70,
-          "inferred": false
-        },
-        {
-          "axis": "言葉の温度",
-          "value": "やさしい",
-          "strength": 34,
-          "opportunity": 66,
-          "inferred": false
-        },
-        {
-          "axis": "主体",
-          "value": "食べ物",
-          "strength": 52,
-          "opportunity": 74,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "嫉妬",
-          "strength": 24,
-          "opportunity": 62,
-          "inferred": false
-        }
-      ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:角を立てない。会話機能:催促。関係性:夫婦。補助特徴:人格:世話焼き、表現:かわいい、言葉の温度:やさしい、主体:食べ物、感情:嫉妬。市場スコア:50。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
-    },
-    {
-      "names": [
-        "角を立てない",
+        "労う",
         "拒否",
-        "家族",
+        "仕事関係",
+        "仕事",
         "世話焼き",
-        "かわいい",
-        "敬語",
-        "うさぎ",
-        "嫉妬"
+        "シュール",
+        "やさしい",
+        "食べ物"
       ],
-      "score": 50,
+      "score": 53,
       "verdict": "保留",
-      "target": "家族向け",
-      "value": "家族との会話で「角を立てない」を満たしながら、拒否を自然に送れる",
+      "target": "仕事関係向け",
+      "value": "仕事関係との会話で「労う」を満たしながら、拒否を自然に送れる",
       "dimensions": [
         {
           "axis": "心理欲求",
-          "value": "角を立てない",
-          "strength": 34,
-          "opportunity": 66,
+          "value": "労う",
+          "strength": 28,
+          "opportunity": 63,
           "inferred": false
         },
         {
           "axis": "会話機能",
           "value": "拒否",
           "strength": 18,
-          "opportunity": 56,
+          "opportunity": 55,
           "inferred": false
         },
         {
           "axis": "関係性",
-          "value": "家族",
-          "strength": 14,
-          "opportunity": 51,
-          "inferred": false
-        },
-        {
-          "axis": "人格",
-          "value": "世話焼き",
+          "value": "仕事関係",
           "strength": 24,
           "opportunity": 63,
           "inferred": false
         },
         {
+          "axis": "利用場面",
+          "value": "仕事",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "人格",
+          "value": "世話焼き",
+          "strength": 30,
+          "opportunity": 69,
+          "inferred": false
+        },
+        {
           "axis": "表現",
-          "value": "かわいい",
-          "strength": 41,
-          "opportunity": 70,
+          "value": "シュール",
+          "strength": 32,
+          "opportunity": 67,
+          "inferred": false
+        },
+        {
+          "axis": "言葉の温度",
+          "value": "やさしい",
+          "strength": 43,
+          "opportunity": 68,
+          "inferred": false
+        },
+        {
+          "axis": "主体",
+          "value": "食べ物",
+          "strength": 63,
+          "opportunity": 60,
+          "inferred": false
+        }
+      ],
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:労う。会話機能:拒否。関係性:仕事関係。補助特徴:利用場面:仕事、人格:世話焼き、表現:シュール、言葉の温度:やさしい、主体:食べ物。市場スコア:53。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+    },
+    {
+      "names": [
+        "角を立てない",
+        "拒否",
+        "仕事関係",
+        "仕事",
+        "無気力",
+        "シュール",
+        "敬語",
+        "猫"
+      ],
+      "score": 52,
+      "verdict": "保留",
+      "target": "仕事関係向け",
+      "value": "仕事関係との会話で「角を立てない」を満たしながら、拒否を自然に送れる",
+      "dimensions": [
+        {
+          "axis": "心理欲求",
+          "value": "角を立てない",
+          "strength": 36,
+          "opportunity": 64,
+          "inferred": false
+        },
+        {
+          "axis": "会話機能",
+          "value": "拒否",
+          "strength": 18,
+          "opportunity": 55,
+          "inferred": false
+        },
+        {
+          "axis": "関係性",
+          "value": "仕事関係",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "利用場面",
+          "value": "仕事",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "人格",
+          "value": "無気力",
+          "strength": 24,
+          "opportunity": 62,
+          "inferred": false
+        },
+        {
+          "axis": "表現",
+          "value": "シュール",
+          "strength": 32,
+          "opportunity": 67,
           "inferred": false
         },
         {
           "axis": "言葉の温度",
           "value": "敬語",
           "strength": 30,
-          "opportunity": 65,
-          "inferred": false
-        },
-        {
-          "axis": "主体",
-          "value": "うさぎ",
-          "strength": 28,
-          "opportunity": 59,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "嫉妬",
-          "strength": 24,
-          "opportunity": 62,
-          "inferred": false
-        }
-      ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:角を立てない。会話機能:拒否。関係性:家族。補助特徴:人格:世話焼き、表現:かわいい、言葉の温度:敬語、主体:うさぎ、感情:嫉妬。市場スコア:50。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
-    },
-    {
-      "names": [
-        "距離を縮める",
-        "催促",
-        "恋人",
-        "世話焼き",
-        "かわいい",
-        "タメ口",
-        "猫",
-        "嫉妬"
-      ],
-      "score": 50,
-      "verdict": "保留",
-      "target": "恋人向け",
-      "value": "恋人との会話で「距離を縮める」を満たしながら、催促を自然に送れる",
-      "dimensions": [
-        {
-          "axis": "心理欲求",
-          "value": "距離を縮める",
-          "strength": 14,
-          "opportunity": 51,
-          "inferred": false
-        },
-        {
-          "axis": "会話機能",
-          "value": "催促",
-          "strength": 31,
-          "opportunity": 71,
-          "inferred": false
-        },
-        {
-          "axis": "関係性",
-          "value": "恋人",
-          "strength": 14,
-          "opportunity": 51,
-          "inferred": false
-        },
-        {
-          "axis": "人格",
-          "value": "世話焼き",
-          "strength": 24,
-          "opportunity": 63,
-          "inferred": false
-        },
-        {
-          "axis": "表現",
-          "value": "かわいい",
-          "strength": 41,
-          "opportunity": 70,
-          "inferred": false
-        },
-        {
-          "axis": "言葉の温度",
-          "value": "タメ口",
-          "strength": 31,
-          "opportunity": 70,
+          "opportunity": 61,
           "inferred": false
         },
         {
           "axis": "主体",
           "value": "猫",
-          "strength": 49,
-          "opportunity": 61,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "嫉妬",
-          "strength": 24,
-          "opportunity": 62,
+          "strength": 62,
+          "opportunity": 68,
           "inferred": false
         }
       ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:距離を縮める。会話機能:催促。関係性:恋人。補助特徴:人格:世話焼き、表現:かわいい、言葉の温度:タメ口、主体:猫、感情:嫉妬。市場スコア:50。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:角を立てない。会話機能:拒否。関係性:仕事関係。補助特徴:利用場面:仕事、人格:無気力、表現:シュール、言葉の温度:敬語、主体:猫。市場スコア:52。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
     },
     {
       "names": [
         "本音代弁",
         "催促",
-        "夫婦",
-        "毒舌",
-        "シュール",
-        "やさしい",
-        "食べ物",
-        "照れ"
+        "仕事関係",
+        "仕事",
+        "無気力",
+        "かわいい",
+        "敬語",
+        "猫"
       ],
-      "score": 49,
+      "score": 51,
       "verdict": "保留",
-      "target": "夫婦向け",
-      "value": "夫婦との会話で「本音代弁」を満たしながら、催促を自然に送れる",
+      "target": "仕事関係向け",
+      "value": "仕事関係との会話で「本音代弁」を満たしながら、催促を自然に送れる",
       "dimensions": [
         {
           "axis": "心理欲求",
           "value": "本音代弁",
-          "strength": 13,
-          "opportunity": 50,
+          "strength": 6,
+          "opportunity": 41,
           "inferred": false
         },
         {
           "axis": "会話機能",
           "value": "催促",
-          "strength": 31,
-          "opportunity": 71,
+          "strength": 34,
+          "opportunity": 70,
           "inferred": false
         },
         {
           "axis": "関係性",
-          "value": "夫婦",
-          "strength": 21,
-          "opportunity": 59,
+          "value": "仕事関係",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "利用場面",
+          "value": "仕事",
+          "strength": 24,
+          "opportunity": 63,
           "inferred": false
         },
         {
           "axis": "人格",
-          "value": "毒舌",
-          "strength": 13,
-          "opportunity": 50,
+          "value": "無気力",
+          "strength": 24,
+          "opportunity": 62,
           "inferred": false
         },
         {
           "axis": "表現",
-          "value": "シュール",
-          "strength": 24,
-          "opportunity": 59,
+          "value": "かわいい",
+          "strength": 40,
+          "opportunity": 64,
           "inferred": false
         },
         {
           "axis": "言葉の温度",
-          "value": "やさしい",
-          "strength": 34,
-          "opportunity": 66,
+          "value": "敬語",
+          "strength": 30,
+          "opportunity": 61,
           "inferred": false
         },
         {
           "axis": "主体",
-          "value": "食べ物",
-          "strength": 52,
-          "opportunity": 74,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "照れ",
-          "strength": 20,
-          "opportunity": 54,
+          "value": "猫",
+          "strength": 62,
+          "opportunity": 68,
           "inferred": false
         }
       ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:本音代弁。会話機能:催促。関係性:夫婦。補助特徴:人格:毒舌、表現:シュール、言葉の温度:やさしい、主体:食べ物、感情:照れ。市場スコア:49。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:本音代弁。会話機能:催促。関係性:仕事関係。補助特徴:利用場面:仕事、人格:無気力、表現:かわいい、言葉の温度:敬語、主体:猫。市場スコア:51。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+    },
+    {
+      "names": [
+        "距離を縮める",
+        "拒否",
+        "仕事関係",
+        "仕事",
+        "無気力",
+        "かわいい",
+        "敬語",
+        "猫"
+      ],
+      "score": 50,
+      "verdict": "保留",
+      "target": "仕事関係向け",
+      "value": "仕事関係との会話で「距離を縮める」を満たしながら、拒否を自然に送れる",
+      "dimensions": [
+        {
+          "axis": "心理欲求",
+          "value": "距離を縮める",
+          "strength": 12,
+          "opportunity": 48,
+          "inferred": false
+        },
+        {
+          "axis": "会話機能",
+          "value": "拒否",
+          "strength": 18,
+          "opportunity": 55,
+          "inferred": false
+        },
+        {
+          "axis": "関係性",
+          "value": "仕事関係",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "利用場面",
+          "value": "仕事",
+          "strength": 24,
+          "opportunity": 63,
+          "inferred": false
+        },
+        {
+          "axis": "人格",
+          "value": "無気力",
+          "strength": 24,
+          "opportunity": 62,
+          "inferred": false
+        },
+        {
+          "axis": "表現",
+          "value": "かわいい",
+          "strength": 40,
+          "opportunity": 64,
+          "inferred": false
+        },
+        {
+          "axis": "言葉の温度",
+          "value": "敬語",
+          "strength": 30,
+          "opportunity": 61,
+          "inferred": false
+        },
+        {
+          "axis": "主体",
+          "value": "猫",
+          "strength": 62,
+          "opportunity": 68,
+          "inferred": false
+        }
+      ],
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:距離を縮める。会話機能:拒否。関係性:仕事関係。補助特徴:利用場面:仕事、人格:無気力、表現:かわいい、言葉の温度:敬語、主体:猫。市場スコア:50。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
     },
     {
       "names": [
         "距離を縮める",
         "催促",
         "家族",
-        "毒舌",
-        "シュール",
-        "やさしい",
-        "食べ物",
-        "照れ"
+        "仕事",
+        "無気力",
+        "かわいい",
+        "敬語",
+        "猫"
       ],
-      "score": 48,
+      "score": 49,
       "verdict": "保留",
       "target": "家族向け",
       "value": "家族との会話で「距離を縮める」を満たしながら、催促を自然に送れる",
@@ -629,361 +854,136 @@
         {
           "axis": "心理欲求",
           "value": "距離を縮める",
-          "strength": 14,
-          "opportunity": 51,
+          "strength": 12,
+          "opportunity": 48,
           "inferred": false
         },
         {
           "axis": "会話機能",
           "value": "催促",
-          "strength": 31,
-          "opportunity": 71,
+          "strength": 34,
+          "opportunity": 70,
           "inferred": false
         },
         {
           "axis": "関係性",
           "value": "家族",
-          "strength": 14,
-          "opportunity": 51,
+          "strength": 12,
+          "opportunity": 48,
+          "inferred": false
+        },
+        {
+          "axis": "利用場面",
+          "value": "仕事",
+          "strength": 24,
+          "opportunity": 63,
           "inferred": false
         },
         {
           "axis": "人格",
-          "value": "毒舌",
-          "strength": 13,
-          "opportunity": 50,
+          "value": "無気力",
+          "strength": 24,
+          "opportunity": 62,
           "inferred": false
         },
         {
           "axis": "表現",
-          "value": "シュール",
-          "strength": 24,
-          "opportunity": 59,
+          "value": "かわいい",
+          "strength": 40,
+          "opportunity": 64,
           "inferred": false
         },
         {
           "axis": "言葉の温度",
-          "value": "やさしい",
-          "strength": 34,
-          "opportunity": 66,
+          "value": "敬語",
+          "strength": 30,
+          "opportunity": 61,
           "inferred": false
         },
         {
           "axis": "主体",
-          "value": "食べ物",
-          "strength": 52,
-          "opportunity": 74,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "照れ",
-          "strength": 20,
-          "opportunity": 54,
+          "value": "猫",
+          "strength": 62,
+          "opportunity": 68,
           "inferred": false
         }
       ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:距離を縮める。会話機能:催促。関係性:家族。補助特徴:人格:毒舌、表現:シュール、言葉の温度:やさしい、主体:食べ物、感情:照れ。市場スコア:48。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:距離を縮める。会話機能:催促。関係性:家族。補助特徴:利用場面:仕事、人格:無気力、表現:かわいい、言葉の温度:敬語、主体:猫。市場スコア:49。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
     },
     {
       "names": [
-        "距離を縮める",
+        "角を立てない",
         "拒否",
-        "家族",
+        "恋人",
+        "仕事",
         "世話焼き",
-        "かわいい",
-        "タメ口",
-        "猫",
-        "嫉妬"
+        "シュール",
+        "やさしい",
+        "食べ物"
       ],
       "score": 48,
       "verdict": "保留",
-      "target": "家族向け",
-      "value": "家族との会話で「距離を縮める」を満たしながら、拒否を自然に送れる",
+      "target": "恋人向け",
+      "value": "恋人との会話で「角を立てない」を満たしながら、拒否を自然に送れる",
       "dimensions": [
         {
           "axis": "心理欲求",
-          "value": "距離を縮める",
-          "strength": 14,
-          "opportunity": 51,
+          "value": "角を立てない",
+          "strength": 36,
+          "opportunity": 64,
           "inferred": false
         },
         {
           "axis": "会話機能",
           "value": "拒否",
           "strength": 18,
-          "opportunity": 56,
-          "inferred": false
-        },
-        {
-          "axis": "関係性",
-          "value": "家族",
-          "strength": 14,
-          "opportunity": 51,
-          "inferred": false
-        },
-        {
-          "axis": "人格",
-          "value": "世話焼き",
-          "strength": 24,
-          "opportunity": 63,
-          "inferred": false
-        },
-        {
-          "axis": "表現",
-          "value": "かわいい",
-          "strength": 41,
-          "opportunity": 70,
-          "inferred": false
-        },
-        {
-          "axis": "言葉の温度",
-          "value": "タメ口",
-          "strength": 31,
-          "opportunity": 70,
-          "inferred": false
-        },
-        {
-          "axis": "主体",
-          "value": "猫",
-          "strength": 49,
-          "opportunity": 61,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "嫉妬",
-          "strength": 24,
-          "opportunity": 62,
-          "inferred": false
-        }
-      ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:距離を縮める。会話機能:拒否。関係性:家族。補助特徴:人格:世話焼き、表現:かわいい、言葉の温度:タメ口、主体:猫、感情:嫉妬。市場スコア:48。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
-    },
-    {
-      "names": [
-        "笑わせる",
-        "催促",
-        "家族",
-        "世話焼き",
-        "かわいい",
-        "敬語",
-        "うさぎ",
-        "嫉妬"
-      ],
-      "score": 46,
-      "verdict": "保留",
-      "target": "家族向け",
-      "value": "家族との会話で「笑わせる」を満たしながら、催促を自然に送れる",
-      "dimensions": [
-        {
-          "axis": "心理欲求",
-          "value": "笑わせる",
-          "strength": 24,
-          "opportunity": 59,
-          "inferred": false
-        },
-        {
-          "axis": "会話機能",
-          "value": "催促",
-          "strength": 31,
-          "opportunity": 71,
-          "inferred": false
-        },
-        {
-          "axis": "関係性",
-          "value": "家族",
-          "strength": 14,
-          "opportunity": 51,
-          "inferred": false
-        },
-        {
-          "axis": "人格",
-          "value": "世話焼き",
-          "strength": 24,
-          "opportunity": 63,
-          "inferred": false
-        },
-        {
-          "axis": "表現",
-          "value": "かわいい",
-          "strength": 41,
-          "opportunity": 70,
-          "inferred": false
-        },
-        {
-          "axis": "言葉の温度",
-          "value": "敬語",
-          "strength": 30,
-          "opportunity": 65,
-          "inferred": false
-        },
-        {
-          "axis": "主体",
-          "value": "うさぎ",
-          "strength": 28,
-          "opportunity": 59,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "嫉妬",
-          "strength": 24,
-          "opportunity": 62,
-          "inferred": false
-        }
-      ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:笑わせる。会話機能:催促。関係性:家族。補助特徴:人格:世話焼き、表現:かわいい、言葉の温度:敬語、主体:うさぎ、感情:嫉妬。市場スコア:46。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
-    },
-    {
-      "names": [
-        "本音代弁",
-        "催促",
-        "家族",
-        "世話焼き",
-        "かわいい",
-        "タメ口",
-        "猫",
-        "嫉妬"
-      ],
-      "score": 46,
-      "verdict": "保留",
-      "target": "家族向け",
-      "value": "家族との会話で「本音代弁」を満たしながら、催促を自然に送れる",
-      "dimensions": [
-        {
-          "axis": "心理欲求",
-          "value": "本音代弁",
-          "strength": 13,
-          "opportunity": 50,
-          "inferred": false
-        },
-        {
-          "axis": "会話機能",
-          "value": "催促",
-          "strength": 31,
-          "opportunity": 71,
-          "inferred": false
-        },
-        {
-          "axis": "関係性",
-          "value": "家族",
-          "strength": 14,
-          "opportunity": 51,
-          "inferred": false
-        },
-        {
-          "axis": "人格",
-          "value": "世話焼き",
-          "strength": 24,
-          "opportunity": 63,
-          "inferred": false
-        },
-        {
-          "axis": "表現",
-          "value": "かわいい",
-          "strength": 41,
-          "opportunity": 70,
-          "inferred": false
-        },
-        {
-          "axis": "言葉の温度",
-          "value": "タメ口",
-          "strength": 31,
-          "opportunity": 70,
-          "inferred": false
-        },
-        {
-          "axis": "主体",
-          "value": "猫",
-          "strength": 49,
-          "opportunity": 61,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "嫉妬",
-          "strength": 24,
-          "opportunity": 62,
-          "inferred": false
-        }
-      ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:本音代弁。会話機能:催促。関係性:家族。補助特徴:人格:世話焼き、表現:かわいい、言葉の温度:タメ口、主体:猫、感情:嫉妬。市場スコア:46。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
-    },
-    {
-      "names": [
-        "本音代弁",
-        "催促",
-        "恋人",
-        "毒舌",
-        "シュール",
-        "敬語",
-        "うさぎ",
-        "照れ"
-      ],
-      "score": 46,
-      "verdict": "保留",
-      "target": "恋人向け",
-      "value": "恋人との会話で「本音代弁」を満たしながら、催促を自然に送れる",
-      "dimensions": [
-        {
-          "axis": "心理欲求",
-          "value": "本音代弁",
-          "strength": 13,
-          "opportunity": 50,
-          "inferred": false
-        },
-        {
-          "axis": "会話機能",
-          "value": "催促",
-          "strength": 31,
-          "opportunity": 71,
+          "opportunity": 55,
           "inferred": false
         },
         {
           "axis": "関係性",
           "value": "恋人",
-          "strength": 14,
-          "opportunity": 51,
+          "strength": 12,
+          "opportunity": 48,
+          "inferred": false
+        },
+        {
+          "axis": "利用場面",
+          "value": "仕事",
+          "strength": 24,
+          "opportunity": 63,
           "inferred": false
         },
         {
           "axis": "人格",
-          "value": "毒舌",
-          "strength": 13,
-          "opportunity": 50,
+          "value": "世話焼き",
+          "strength": 30,
+          "opportunity": 69,
           "inferred": false
         },
         {
           "axis": "表現",
           "value": "シュール",
-          "strength": 24,
-          "opportunity": 59,
+          "strength": 32,
+          "opportunity": 67,
           "inferred": false
         },
         {
           "axis": "言葉の温度",
-          "value": "敬語",
-          "strength": 30,
-          "opportunity": 65,
+          "value": "やさしい",
+          "strength": 43,
+          "opportunity": 68,
           "inferred": false
         },
         {
           "axis": "主体",
-          "value": "うさぎ",
-          "strength": 28,
-          "opportunity": 59,
-          "inferred": false
-        },
-        {
-          "axis": "感情",
-          "value": "照れ",
-          "strength": 20,
-          "opportunity": 54,
+          "value": "食べ物",
+          "strength": 63,
+          "opportunity": 60,
           "inferred": false
         }
       ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:本音代弁。会話機能:催促。関係性:恋人。補助特徴:人格:毒舌、表現:シュール、言葉の温度:敬語、主体:うさぎ、感情:照れ。市場スコア:46。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:角を立てない。会話機能:拒否。関係性:恋人。補助特徴:利用場面:仕事、人格:世話焼き、表現:シュール、言葉の温度:やさしい、主体:食べ物。市場スコア:48。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
     }
   ],
   "insights": {
@@ -996,96 +996,102 @@
             "axis": "subject",
             "axisLabel": "主体",
             "value": "食べ物",
-            "count": 6,
+            "count": 9,
             "ranks": [
-              8,
-              28,
-              29,
-              47,
-              65,
-              66
+              4,
+              5,
+              22,
+              32,
+              57,
+              61,
+              71,
+              79,
+              96
             ],
-            "avgRank": 41,
-            "strength": 52,
-            "competition": 60,
-            "opportunity": 74
+            "avgRank": 47,
+            "strength": 63,
+            "competition": 84,
+            "opportunity": 60
           },
           {
             "axis": "subject",
             "axisLabel": "主体",
             "value": "猫",
-            "count": 7,
+            "count": 8,
             "ranks": [
-              19,
-              31,
-              61,
-              69,
-              76,
-              90,
-              91
+              1,
+              20,
+              28,
+              37,
+              43,
+              48,
+              58,
+              63
             ],
-            "avgRank": 62,
-            "strength": 49,
-            "competition": 68,
-            "opportunity": 61
-          },
-          {
-            "axis": "subject",
-            "axisLabel": "主体",
-            "value": "うさぎ",
-            "count": 3,
-            "ranks": [
-              41,
-              72,
-              92
-            ],
-            "avgRank": 68,
-            "strength": 28,
-            "competition": 36,
-            "opportunity": 59
-          },
-          {
-            "axis": "subject",
-            "axisLabel": "主体",
-            "value": "鳥",
-            "count": 3,
-            "ranks": [
-              45,
-              54,
-              106
-            ],
-            "avgRank": 68,
-            "strength": 28,
-            "competition": 36,
-            "opportunity": 59
-          },
-          {
-            "axis": "subject",
-            "axisLabel": "主体",
-            "value": "人物",
-            "count": 3,
-            "ranks": [
-              82,
-              86,
-              94
-            ],
-            "avgRank": 87,
-            "strength": 22,
-            "competition": 36,
-            "opportunity": 51
+            "avgRank": 37,
+            "strength": 62,
+            "competition": 76,
+            "opportunity": 68
           },
           {
             "axis": "subject",
             "axisLabel": "主体",
             "value": "犬",
-            "count": 1,
+            "count": 4,
             "ranks": [
-              100
+              23,
+              34,
+              106,
+              108
             ],
-            "avgRank": 100,
-            "strength": 8,
-            "competition": 20,
-            "opportunity": 43
+            "avgRank": 68,
+            "strength": 33,
+            "competition": 44,
+            "opportunity": 61
+          },
+          {
+            "axis": "subject",
+            "axisLabel": "主体",
+            "value": "鳥",
+            "count": 2,
+            "ranks": [
+              38,
+              65
+            ],
+            "avgRank": 52,
+            "strength": 30,
+            "competition": 28,
+            "opportunity": 65
+          },
+          {
+            "axis": "subject",
+            "axisLabel": "主体",
+            "value": "人物",
+            "count": 4,
+            "ranks": [
+              50,
+              88,
+              90,
+              101
+            ],
+            "avgRank": 82,
+            "strength": 28,
+            "competition": 44,
+            "opportunity": 54
+          },
+          {
+            "axis": "subject",
+            "axisLabel": "主体",
+            "value": "うさぎ",
+            "count": 2,
+            "ranks": [
+              36,
+              102
+            ],
+            "avgRank": 69,
+            "strength": 24,
+            "competition": 28,
+            "opportunity": 58
           }
         ]
       },
@@ -1096,15 +1102,15 @@
           {
             "axis": "relation",
             "axisLabel": "関係性",
-            "value": "夫婦",
+            "value": "仕事関係",
             "count": 1,
             "ranks": [
-              64
+              54
             ],
-            "avgRank": 64,
-            "strength": 21,
+            "avgRank": 54,
+            "strength": 24,
             "competition": 20,
-            "opportunity": 59
+            "opportunity": 63
           },
           {
             "axis": "relation",
@@ -1112,12 +1118,12 @@
             "value": "家族",
             "count": 1,
             "ranks": [
-              82
+              90
             ],
-            "avgRank": 82,
-            "strength": 14,
+            "avgRank": 90,
+            "strength": 12,
             "competition": 20,
-            "opportunity": 51
+            "opportunity": 48
           },
           {
             "axis": "relation",
@@ -1125,12 +1131,31 @@
             "value": "恋人",
             "count": 1,
             "ranks": [
-              82
+              90
             ],
-            "avgRank": 82,
-            "strength": 14,
+            "avgRank": 90,
+            "strength": 12,
             "competition": 20,
-            "opportunity": 51
+            "opportunity": 48
+          }
+        ]
+      },
+      {
+        "axis": "scene",
+        "label": "利用場面",
+        "signals": [
+          {
+            "axis": "scene",
+            "axisLabel": "利用場面",
+            "value": "仕事",
+            "count": 1,
+            "ranks": [
+              54
+            ],
+            "avgRank": 54,
+            "strength": 24,
+            "competition": 20,
+            "opportunity": 63
           }
         ]
       },
@@ -1142,14 +1167,15 @@
             "axis": "function",
             "axisLabel": "会話機能",
             "value": "催促",
-            "count": 1,
+            "count": 2,
             "ranks": [
-              34
+              11,
+              66
             ],
-            "avgRank": 34,
-            "strength": 31,
-            "competition": 20,
-            "opportunity": 71
+            "avgRank": 39,
+            "strength": 34,
+            "competition": 28,
+            "opportunity": 70
           },
           {
             "axis": "function",
@@ -1157,45 +1183,12 @@
             "value": "拒否",
             "count": 1,
             "ranks": [
-              71
+              72
             ],
-            "avgRank": 71,
+            "avgRank": 72,
             "strength": 18,
             "competition": 20,
-            "opportunity": 56
-          }
-        ]
-      },
-      {
-        "axis": "emotion",
-        "label": "感情",
-        "signals": [
-          {
-            "axis": "emotion",
-            "axisLabel": "感情",
-            "value": "嫉妬",
-            "count": 1,
-            "ranks": [
-              55
-            ],
-            "avgRank": 55,
-            "strength": 24,
-            "competition": 20,
-            "opportunity": 62
-          },
-          {
-            "axis": "emotion",
-            "axisLabel": "感情",
-            "value": "照れ",
-            "count": 2,
-            "ranks": [
-              56,
-              100
-            ],
-            "avgRank": 78,
-            "strength": 20,
-            "competition": 28,
-            "opportunity": 54
+            "opportunity": 55
           }
         ]
       },
@@ -1209,12 +1202,25 @@
             "value": "世話焼き",
             "count": 1,
             "ranks": [
-              54
+              38
             ],
-            "avgRank": 54,
+            "avgRank": 38,
+            "strength": 30,
+            "competition": 20,
+            "opportunity": 69
+          },
+          {
+            "axis": "personality",
+            "axisLabel": "人格",
+            "value": "無気力",
+            "count": 1,
+            "ranks": [
+              56
+            ],
+            "avgRank": 56,
             "strength": 24,
             "competition": 20,
-            "opportunity": 63
+            "opportunity": 62
           },
           {
             "axis": "personality",
@@ -1222,12 +1228,12 @@
             "value": "毒舌",
             "count": 1,
             "ranks": [
-              85
+              105
             ],
-            "avgRank": 85,
-            "strength": 13,
+            "avgRank": 105,
+            "strength": 6,
             "competition": 20,
-            "opportunity": 50
+            "opportunity": 41
           }
         ]
       },
@@ -1239,16 +1245,33 @@
             "axis": "tone",
             "axisLabel": "言葉の温度",
             "value": "やさしい",
+            "count": 5,
+            "ranks": [
+              25,
+              31,
+              44,
+              68,
+              98
+            ],
+            "avgRank": 53,
+            "strength": 43,
+            "competition": 52,
+            "opportunity": 68
+          },
+          {
+            "axis": "tone",
+            "axisLabel": "言葉の温度",
+            "value": "敬語",
             "count": 3,
             "ranks": [
-              39,
-              44,
-              72
+              31,
+              74,
+              86
             ],
-            "avgRank": 52,
-            "strength": 34,
+            "avgRank": 64,
+            "strength": 30,
             "competition": 36,
-            "opportunity": 66
+            "opportunity": 61
           },
           {
             "axis": "tone",
@@ -1256,25 +1279,11 @@
             "value": "タメ口",
             "count": 1,
             "ranks": [
-              36
+              49
             ],
-            "avgRank": 36,
-            "strength": 31,
+            "avgRank": 49,
+            "strength": 26,
             "competition": 20,
-            "opportunity": 70
-          },
-          {
-            "axis": "tone",
-            "axisLabel": "言葉の温度",
-            "value": "敬語",
-            "count": 2,
-            "ranks": [
-              39,
-              62
-            ],
-            "avgRank": 51,
-            "strength": 30,
-            "competition": 28,
             "opportunity": 65
           }
         ]
@@ -1287,17 +1296,18 @@
             "axis": "visual",
             "axisLabel": "表現",
             "value": "かわいい",
-            "count": 4,
+            "count": 5,
             "ranks": [
-              16,
-              46,
-              56,
-              61
+              17,
+              58,
+              69,
+              70,
+              96
             ],
-            "avgRank": 45,
-            "strength": 41,
-            "competition": 44,
-            "opportunity": 70
+            "avgRank": 62,
+            "strength": 40,
+            "competition": 52,
+            "opportunity": 64
           },
           {
             "axis": "visual",
@@ -1305,13 +1315,13 @@
             "value": "シュール",
             "count": 2,
             "ranks": [
-              34,
-              99
+              11,
+              80
             ],
-            "avgRank": 67,
-            "strength": 24,
+            "avgRank": 46,
+            "strength": 32,
             "competition": 28,
-            "opportunity": 59
+            "opportunity": 67
           }
         ]
       },
@@ -1323,16 +1333,17 @@
             "axis": "need",
             "axisLabel": "心理欲求",
             "value": "角を立てない",
-            "count": 3,
+            "count": 4,
             "ranks": [
-              39,
-              44,
-              72
+              25,
+              31,
+              86,
+              98
             ],
-            "avgRank": 52,
-            "strength": 34,
-            "competition": 36,
-            "opportunity": 66
+            "avgRank": 60,
+            "strength": 36,
+            "competition": 44,
+            "opportunity": 64
           },
           {
             "axis": "need",
@@ -1340,13 +1351,27 @@
             "value": "笑わせる",
             "count": 2,
             "ranks": [
-              34,
-              99
+              11,
+              80
             ],
-            "avgRank": 67,
-            "strength": 24,
+            "avgRank": 46,
+            "strength": 32,
             "competition": 28,
-            "opportunity": 59
+            "opportunity": 67
+          },
+          {
+            "axis": "need",
+            "axisLabel": "心理欲求",
+            "value": "労う",
+            "count": 2,
+            "ranks": [
+              44,
+              68
+            ],
+            "avgRank": 56,
+            "strength": 28,
+            "competition": 28,
+            "opportunity": 63
           },
           {
             "axis": "need",
@@ -1354,12 +1379,12 @@
             "value": "距離を縮める",
             "count": 1,
             "ranks": [
-              82
+              90
             ],
-            "avgRank": 82,
-            "strength": 14,
+            "avgRank": 90,
+            "strength": 12,
             "competition": 20,
-            "opportunity": 51
+            "opportunity": 48
           },
           {
             "axis": "need",
@@ -1367,12 +1392,12 @@
             "value": "本音代弁",
             "count": 1,
             "ranks": [
-              85
+              105
             ],
-            "avgRank": 85,
-            "strength": 13,
+            "avgRank": 105,
+            "strength": 6,
             "competition": 20,
-            "opportunity": 50
+            "opportunity": 41
           }
         ]
       }
@@ -1392,9 +1417,9 @@
           }
         ],
         "count": 1,
-        "avgRank": 34,
+        "avgRank": 11,
         "scarcity": 88,
-        "score": 71
+        "score": 83
       },
       {
         "parts": [
@@ -1410,27 +1435,9 @@
           }
         ],
         "count": 1,
-        "avgRank": 34,
+        "avgRank": 11,
         "scarcity": 88,
-        "score": 71
-      },
-      {
-        "parts": [
-          {
-            "axis": "tone",
-            "axisLabel": "言葉の温度",
-            "value": "敬語"
-          },
-          {
-            "axis": "need",
-            "axisLabel": "心理欲求",
-            "value": "角を立てない"
-          }
-        ],
-        "count": 1,
-        "avgRank": 39,
-        "scarcity": 88,
-        "score": 69
+        "score": 83
       },
       {
         "parts": [
@@ -1446,8 +1453,26 @@
           }
         ],
         "count": 3,
-        "avgRank": 52,
+        "avgRank": 51,
         "scarcity": 64,
+        "score": 70
+      },
+      {
+        "parts": [
+          {
+            "axis": "visual",
+            "axisLabel": "表現",
+            "value": "シュール"
+          },
+          {
+            "axis": "need",
+            "axisLabel": "心理欲求",
+            "value": "笑わせる"
+          }
+        ],
+        "count": 2,
+        "avgRank": 46,
+        "scarcity": 76,
         "score": 69
       },
       {
@@ -1464,45 +1489,63 @@
           }
         ],
         "count": 1,
-        "avgRank": 54,
+        "avgRank": 38,
         "scarcity": 88,
-        "score": 61
+        "score": 69
       },
       {
         "parts": [
           {
-            "axis": "emotion",
-            "axisLabel": "感情",
-            "value": "照れ"
-          },
-          {
-            "axis": "visual",
-            "axisLabel": "表現",
-            "value": "かわいい"
-          }
-        ],
-        "count": 1,
-        "avgRank": 56,
-        "scarcity": 88,
-        "score": 60
-      },
-      {
-        "parts": [
-          {
-            "axis": "visual",
-            "axisLabel": "表現",
-            "value": "シュール"
+            "axis": "tone",
+            "axisLabel": "言葉の温度",
+            "value": "やさしい"
           },
           {
             "axis": "need",
             "axisLabel": "心理欲求",
-            "value": "笑わせる"
+            "value": "労う"
           }
         ],
         "count": 2,
-        "avgRank": 67,
+        "avgRank": 56,
         "scarcity": 76,
-        "score": 59
+        "score": 64
+      },
+      {
+        "parts": [
+          {
+            "axis": "tone",
+            "axisLabel": "言葉の温度",
+            "value": "敬語"
+          },
+          {
+            "axis": "need",
+            "axisLabel": "心理欲求",
+            "value": "角を立てない"
+          }
+        ],
+        "count": 2,
+        "avgRank": 59,
+        "scarcity": 76,
+        "score": 63
+      },
+      {
+        "parts": [
+          {
+            "axis": "relation",
+            "axisLabel": "関係性",
+            "value": "仕事関係"
+          },
+          {
+            "axis": "scene",
+            "axisLabel": "利用場面",
+            "value": "仕事"
+          }
+        ],
+        "count": 1,
+        "avgRank": 54,
+        "scarcity": 88,
+        "score": 61
       },
       {
         "parts": [
@@ -1518,34 +1561,52 @@
           }
         ],
         "count": 1,
-        "avgRank": 61,
+        "avgRank": 58,
         "scarcity": 88,
-        "score": 58
+        "score": 59
       },
       {
         "parts": [
           {
             "axis": "subject",
             "axisLabel": "主体",
-            "value": "うさぎ"
+            "value": "くま"
+          },
+          {
+            "axis": "visual",
+            "axisLabel": "表現",
+            "value": "かわいい"
+          }
+        ],
+        "count": 1,
+        "avgRank": 70,
+        "scarcity": 88,
+        "score": 53
+      },
+      {
+        "parts": [
+          {
+            "axis": "subject",
+            "axisLabel": "主体",
+            "value": "くま"
           },
           {
             "axis": "tone",
             "axisLabel": "言葉の温度",
-            "value": "やさしい"
+            "value": "敬語"
           }
         ],
         "count": 1,
-        "avgRank": 72,
+        "avgRank": 86,
         "scarcity": 88,
-        "score": 52
+        "score": 45
       },
       {
         "parts": [
           {
             "axis": "subject",
             "axisLabel": "主体",
-            "value": "うさぎ"
+            "value": "くま"
           },
           {
             "axis": "need",
@@ -1554,9 +1615,9 @@
           }
         ],
         "count": 1,
-        "avgRank": 72,
+        "avgRank": 86,
         "scarcity": 88,
-        "score": 52
+        "score": 45
       },
       {
         "parts": [
@@ -1572,9 +1633,9 @@
           }
         ],
         "count": 1,
-        "avgRank": 82,
+        "avgRank": 90,
         "scarcity": 88,
-        "score": 47
+        "score": 43
       },
       {
         "parts": [
@@ -1590,9 +1651,9 @@
           }
         ],
         "count": 1,
-        "avgRank": 82,
+        "avgRank": 90,
         "scarcity": 88,
-        "score": 47
+        "score": 43
       },
       {
         "parts": [
@@ -1608,45 +1669,9 @@
           }
         ],
         "count": 1,
-        "avgRank": 82,
+        "avgRank": 90,
         "scarcity": 88,
-        "score": 47
-      },
-      {
-        "parts": [
-          {
-            "axis": "relation",
-            "axisLabel": "関係性",
-            "value": "家族"
-          },
-          {
-            "axis": "need",
-            "axisLabel": "心理欲求",
-            "value": "距離を縮める"
-          }
-        ],
-        "count": 1,
-        "avgRank": 82,
-        "scarcity": 88,
-        "score": 47
-      },
-      {
-        "parts": [
-          {
-            "axis": "relation",
-            "axisLabel": "関係性",
-            "value": "恋人"
-          },
-          {
-            "axis": "need",
-            "axisLabel": "心理欲求",
-            "value": "距離を縮める"
-          }
-        ],
-        "count": 1,
-        "avgRank": 82,
-        "scarcity": 88,
-        "score": 47
+        "score": 43
       }
     ],
     "marketGaps": [
@@ -1654,30 +1679,70 @@
         "axis": "function",
         "axisLabel": "会話機能",
         "value": "催促",
+        "count": 2,
+        "ranks": [
+          11,
+          66
+        ],
+        "avgRank": 39,
+        "strength": 34,
+        "competition": 28,
+        "opportunity": 70
+      },
+      {
+        "axis": "personality",
+        "axisLabel": "人格",
+        "value": "世話焼き",
         "count": 1,
         "ranks": [
-          34
+          38
         ],
-        "avgRank": 34,
-        "strength": 31,
+        "avgRank": 38,
+        "strength": 30,
         "competition": 20,
-        "opportunity": 71
+        "opportunity": 69
       },
       {
         "axis": "visual",
         "axisLabel": "表現",
-        "value": "かわいい",
-        "count": 4,
+        "value": "シュール",
+        "count": 2,
         "ranks": [
-          16,
-          46,
-          56,
-          61
+          11,
+          80
         ],
-        "avgRank": 45,
-        "strength": 41,
-        "competition": 44,
-        "opportunity": 70
+        "avgRank": 46,
+        "strength": 32,
+        "competition": 28,
+        "opportunity": 67
+      },
+      {
+        "axis": "need",
+        "axisLabel": "心理欲求",
+        "value": "笑わせる",
+        "count": 2,
+        "ranks": [
+          11,
+          80
+        ],
+        "avgRank": 46,
+        "strength": 32,
+        "competition": 28,
+        "opportunity": 67
+      },
+      {
+        "axis": "subject",
+        "axisLabel": "主体",
+        "value": "鳥",
+        "count": 2,
+        "ranks": [
+          38,
+          65
+        ],
+        "avgRank": 52,
+        "strength": 30,
+        "competition": 28,
+        "opportunity": 65
       },
       {
         "axis": "tone",
@@ -1685,61 +1750,47 @@
         "value": "タメ口",
         "count": 1,
         "ranks": [
-          36
+          49
         ],
-        "avgRank": 36,
-        "strength": 31,
+        "avgRank": 49,
+        "strength": 26,
         "competition": 20,
-        "opportunity": 70
-      },
-      {
-        "axis": "tone",
-        "axisLabel": "言葉の温度",
-        "value": "やさしい",
-        "count": 3,
-        "ranks": [
-          39,
-          44,
-          72
-        ],
-        "avgRank": 52,
-        "strength": 34,
-        "competition": 36,
-        "opportunity": 66
+        "opportunity": 65
       },
       {
         "axis": "need",
         "axisLabel": "心理欲求",
         "value": "角を立てない",
-        "count": 3,
+        "count": 4,
         "ranks": [
-          39,
-          44,
-          72
+          25,
+          31,
+          86,
+          98
         ],
-        "avgRank": 52,
-        "strength": 34,
-        "competition": 36,
-        "opportunity": 66
+        "avgRank": 60,
+        "strength": 36,
+        "competition": 44,
+        "opportunity": 64
       },
       {
-        "axis": "tone",
-        "axisLabel": "言葉の温度",
-        "value": "敬語",
+        "axis": "need",
+        "axisLabel": "心理欲求",
+        "value": "労う",
         "count": 2,
         "ranks": [
-          39,
-          62
+          44,
+          68
         ],
-        "avgRank": 51,
-        "strength": 30,
+        "avgRank": 56,
+        "strength": 28,
         "competition": 28,
-        "opportunity": 65
+        "opportunity": 63
       },
       {
-        "axis": "personality",
-        "axisLabel": "人格",
-        "value": "世話焼き",
+        "axis": "relation",
+        "axisLabel": "関係性",
+        "value": "仕事関係",
         "count": 1,
         "ranks": [
           54
@@ -1750,14 +1801,27 @@
         "opportunity": 63
       },
       {
-        "axis": "emotion",
-        "axisLabel": "感情",
-        "value": "嫉妬",
+        "axis": "scene",
+        "axisLabel": "利用場面",
+        "value": "仕事",
         "count": 1,
         "ranks": [
-          55
+          54
         ],
-        "avgRank": 55,
+        "avgRank": 54,
+        "strength": 24,
+        "competition": 20,
+        "opportunity": 63
+      },
+      {
+        "axis": "personality",
+        "axisLabel": "人格",
+        "value": "無気力",
+        "count": 1,
+        "ranks": [
+          56
+        ],
+        "avgRank": 56,
         "strength": 24,
         "competition": 20,
         "opportunity": 62
@@ -1765,60 +1829,18 @@
       {
         "axis": "subject",
         "axisLabel": "主体",
-        "value": "うさぎ",
-        "count": 3,
+        "value": "犬",
+        "count": 4,
         "ranks": [
-          41,
-          72,
-          92
+          23,
+          34,
+          106,
+          108
         ],
         "avgRank": 68,
-        "strength": 28,
-        "competition": 36,
-        "opportunity": 59
-      },
-      {
-        "axis": "subject",
-        "axisLabel": "主体",
-        "value": "鳥",
-        "count": 3,
-        "ranks": [
-          45,
-          54,
-          106
-        ],
-        "avgRank": 68,
-        "strength": 28,
-        "competition": 36,
-        "opportunity": 59
-      },
-      {
-        "axis": "visual",
-        "axisLabel": "表現",
-        "value": "シュール",
-        "count": 2,
-        "ranks": [
-          34,
-          99
-        ],
-        "avgRank": 67,
-        "strength": 24,
-        "competition": 28,
-        "opportunity": 59
-      },
-      {
-        "axis": "need",
-        "axisLabel": "心理欲求",
-        "value": "笑わせる",
-        "count": 2,
-        "ranks": [
-          34,
-          99
-        ],
-        "avgRank": 67,
-        "strength": 24,
-        "competition": 28,
-        "opportunity": 59
+        "strength": 33,
+        "competition": 44,
+        "opportunity": 61
       }
     ],
     "fallbackUsed": {
@@ -1832,154 +1854,122 @@
       "axis": "subject",
       "axisLabel": "主体",
       "value": "食べ物",
-      "count": 6,
+      "count": 9,
       "ranks": [
-        8,
-        28,
-        29,
-        47,
-        65,
-        66
+        4,
+        5,
+        22,
+        32,
+        57,
+        61,
+        71,
+        79,
+        96
       ],
-      "avgRank": 41,
-      "strength": 52,
-      "competition": 60,
-      "opportunity": 74
+      "avgRank": 47,
+      "strength": 63,
+      "competition": 84,
+      "opportunity": 60
     },
     {
       "axis": "subject",
       "axisLabel": "主体",
       "value": "猫",
-      "count": 7,
+      "count": 8,
       "ranks": [
-        19,
-        31,
-        61,
-        69,
-        76,
-        90,
-        91
+        1,
+        20,
+        28,
+        37,
+        43,
+        48,
+        58,
+        63
       ],
-      "avgRank": 62,
-      "strength": 49,
-      "competition": 68,
-      "opportunity": 61
-    },
-    {
-      "axis": "visual",
-      "axisLabel": "表現",
-      "value": "かわいい",
-      "count": 4,
-      "ranks": [
-        16,
-        46,
-        56,
-        61
-      ],
-      "avgRank": 45,
-      "strength": 41,
-      "competition": 44,
-      "opportunity": 70
+      "avgRank": 37,
+      "strength": 62,
+      "competition": 76,
+      "opportunity": 68
     },
     {
       "axis": "tone",
       "axisLabel": "言葉の温度",
       "value": "やさしい",
-      "count": 3,
+      "count": 5,
       "ranks": [
-        39,
+        25,
+        31,
         44,
-        72
+        68,
+        98
       ],
-      "avgRank": 52,
-      "strength": 34,
-      "competition": 36,
-      "opportunity": 66
+      "avgRank": 53,
+      "strength": 43,
+      "competition": 52,
+      "opportunity": 68
+    },
+    {
+      "axis": "visual",
+      "axisLabel": "表現",
+      "value": "かわいい",
+      "count": 5,
+      "ranks": [
+        17,
+        58,
+        69,
+        70,
+        96
+      ],
+      "avgRank": 62,
+      "strength": 40,
+      "competition": 52,
+      "opportunity": 64
     },
     {
       "axis": "need",
       "axisLabel": "心理欲求",
       "value": "角を立てない",
-      "count": 3,
+      "count": 4,
       "ranks": [
-        39,
-        44,
-        72
+        25,
+        31,
+        86,
+        98
       ],
-      "avgRank": 52,
-      "strength": 34,
-      "competition": 36,
-      "opportunity": 66
+      "avgRank": 60,
+      "strength": 36,
+      "competition": 44,
+      "opportunity": 64
     },
     {
       "axis": "function",
       "axisLabel": "会話機能",
       "value": "催促",
-      "count": 1,
+      "count": 2,
       "ranks": [
-        34
+        11,
+        66
       ],
-      "avgRank": 34,
-      "strength": 31,
-      "competition": 20,
-      "opportunity": 71
-    },
-    {
-      "axis": "tone",
-      "axisLabel": "言葉の温度",
-      "value": "タメ口",
-      "count": 1,
-      "ranks": [
-        36
-      ],
-      "avgRank": 36,
-      "strength": 31,
-      "competition": 20,
+      "avgRank": 39,
+      "strength": 34,
+      "competition": 28,
       "opportunity": 70
     },
     {
-      "axis": "tone",
-      "axisLabel": "言葉の温度",
-      "value": "敬語",
-      "count": 2,
-      "ranks": [
-        39,
-        62
-      ],
-      "avgRank": 51,
-      "strength": 30,
-      "competition": 28,
-      "opportunity": 65
-    },
-    {
       "axis": "subject",
       "axisLabel": "主体",
-      "value": "うさぎ",
-      "count": 3,
+      "value": "犬",
+      "count": 4,
       "ranks": [
-        41,
-        72,
-        92
+        23,
+        34,
+        106,
+        108
       ],
       "avgRank": 68,
-      "strength": 28,
-      "competition": 36,
-      "opportunity": 59
-    },
-    {
-      "axis": "subject",
-      "axisLabel": "主体",
-      "value": "鳥",
-      "count": 3,
-      "ranks": [
-        45,
-        54,
-        106
-      ],
-      "avgRank": 68,
-      "strength": 28,
-      "competition": 36,
-      "opportunity": 59
+      "strength": 33,
+      "competition": 44,
+      "opportunity": 61
     },
     {
       "axis": "visual",
@@ -1987,13 +1977,13 @@
       "value": "シュール",
       "count": 2,
       "ranks": [
-        34,
-        99
+        11,
+        80
       ],
-      "avgRank": 67,
-      "strength": 24,
+      "avgRank": 46,
+      "strength": 32,
       "competition": 28,
-      "opportunity": 59
+      "opportunity": 67
     },
     {
       "axis": "need",
@@ -2001,13 +1991,42 @@
       "value": "笑わせる",
       "count": 2,
       "ranks": [
-        34,
-        99
+        11,
+        80
       ],
-      "avgRank": 67,
-      "strength": 24,
+      "avgRank": 46,
+      "strength": 32,
       "competition": 28,
-      "opportunity": 59
+      "opportunity": 67
+    },
+    {
+      "axis": "tone",
+      "axisLabel": "言葉の温度",
+      "value": "敬語",
+      "count": 3,
+      "ranks": [
+        31,
+        74,
+        86
+      ],
+      "avgRank": 64,
+      "strength": 30,
+      "competition": 36,
+      "opportunity": 61
+    },
+    {
+      "axis": "subject",
+      "axisLabel": "主体",
+      "value": "鳥",
+      "count": 2,
+      "ranks": [
+        38,
+        65
+      ],
+      "avgRank": 52,
+      "strength": 30,
+      "competition": 28,
+      "opportunity": 65
     },
     {
       "axis": "personality",
@@ -2015,66 +2034,84 @@
       "value": "世話焼き",
       "count": 1,
       "ranks": [
-        54
+        38
       ],
-      "avgRank": 54,
-      "strength": 24,
+      "avgRank": 38,
+      "strength": 30,
       "competition": 20,
-      "opportunity": 63
+      "opportunity": 69
     },
     {
-      "axis": "emotion",
-      "axisLabel": "感情",
-      "value": "嫉妬",
-      "count": 1,
+      "axis": "need",
+      "axisLabel": "心理欲求",
+      "value": "労う",
+      "count": 2,
       "ranks": [
-        55
+        44,
+        68
       ],
-      "avgRank": 55,
-      "strength": 24,
-      "competition": 20,
-      "opportunity": 62
+      "avgRank": 56,
+      "strength": 28,
+      "competition": 28,
+      "opportunity": 63
     },
     {
       "axis": "subject",
       "axisLabel": "主体",
       "value": "人物",
-      "count": 3,
+      "count": 4,
       "ranks": [
-        82,
-        86,
-        94
+        50,
+        88,
+        90,
+        101
       ],
-      "avgRank": 87,
-      "strength": 22,
-      "competition": 36,
-      "opportunity": 51
+      "avgRank": 82,
+      "strength": 28,
+      "competition": 44,
+      "opportunity": 54
     },
     {
-      "axis": "relation",
-      "axisLabel": "関係性",
-      "value": "夫婦",
+      "axis": "tone",
+      "axisLabel": "言葉の温度",
+      "value": "タメ口",
       "count": 1,
       "ranks": [
-        64
+        49
       ],
-      "avgRank": 64,
-      "strength": 21,
+      "avgRank": 49,
+      "strength": 26,
       "competition": 20,
-      "opportunity": 59
+      "opportunity": 65
+    },
+    {
+      "axis": "subject",
+      "axisLabel": "主体",
+      "value": "うさぎ",
+      "count": 2,
+      "ranks": [
+        36,
+        102
+      ],
+      "avgRank": 69,
+      "strength": 24,
+      "competition": 28,
+      "opportunity": 58
     }
   ],
   "ranking": [
     {
       "rank": 1,
-      "title": "ぶたたの年末年始",
+      "title": "ポジティブ猫ねむちゃん 5",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38314912/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38314912/ja?country=JP",
-      "features": []
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38352620/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38352620/ja?country=JP",
+      "features": [
+        "主体:猫"
+      ]
     },
     {
-      "rank": 8,
+      "rank": 4,
       "title": "絵本「パンどろぼう」",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
       "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/20477611/LINEStorePC/main.png",
@@ -2084,145 +2121,25 @@
       ]
     },
     {
-      "rank": 12,
-      "title": "Animation only icon FRIC 30",
+      "rank": 5,
+      "title": "絵本「パンどろぼう」イベントスタンプ",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38100471/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38100471/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 14,
-      "title": "ぱやぱやにゃん",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38215554/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38215554/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 16,
-      "title": "2027未年✿モコモコふわちゃん",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38308124/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38308124/ja?country=JP",
-      "features": [
-        "表現:かわいい"
-      ]
-    },
-    {
-      "rank": 18,
-      "title": "ちいさな♡ダックス隊",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37106908/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37106908/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 19,
-      "title": "Animation only icon 動く★黒猫ねろまる",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/36613908/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/36613908/ja?country=JP",
-      "features": [
-        "主体:猫"
-      ]
-    },
-    {
-      "rank": 21,
-      "title": "はむにぎり①",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/33199521/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/33199521/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 22,
-      "title": "Animation only icon もちにゃみ3",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/33896433/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/33896433/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 24,
-      "title": "冬のシマエナガ♪",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38122472/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38122472/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 25,
-      "title": "架空の神/架空のギリシャ神話",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/29460203/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/29460203/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 26,
-      "title": "映画『仁義なき戦い』菅原文太編",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37934540/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37934540/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 27,
-      "title": "Animation only icon もちにゃみ",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/26601582/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/26601582/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 28,
-      "title": "Popup only icon 絵本「パンどろぼう」とびだす挨拶スタンプ",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/24139863/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/24139863/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38286520/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38286520/ja?country=JP",
       "features": [
         "主体:食べ物"
       ]
     },
     {
-      "rank": 29,
-      "title": "絵本「パンどろぼう」毎日使えるスタンプ",
+      "rank": 10,
+      "title": "うるせぇトリのことば展スタンプ",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/36666032/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/36666032/ja?country=JP",
-      "features": [
-        "主体:食べ物"
-      ]
-    },
-    {
-      "rank": 30,
-      "title": "ホワイトタイガーとブラックタイガー7",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38297209/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38297209/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38060113/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38060113/ja?country=JP",
       "features": []
     },
     {
-      "rank": 31,
-      "title": "Popup only icon 飛び出す✨冬と猫とマフラー♡",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38269398/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38269398/ja?country=JP",
-      "features": [
-        "主体:猫"
-      ]
-    },
-    {
-      "rank": 32,
-      "title": "Animation only icon FRIC 29",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37281549/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37281549/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 34,
+      "rank": 11,
       "title": "はな子✿シュールでなんかじわるお返事。",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
       "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38060103/LINEStorePC/main.png",
@@ -2234,33 +2151,116 @@
       ]
     },
     {
-      "rank": 35,
-      "title": "北欧風＊冬ミルクティー",
+      "rank": 14,
+      "title": "Animation only icon FRIC 30",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38255228/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38255228/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38100471/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38100471/ja?country=JP",
       "features": []
     },
     {
-      "rank": 36,
-      "title": "ホロライブ麻雀-ホロじゃん-LINEスタンプ",
+      "rank": 17,
+      "title": "2027未年✿モコモコふわちゃん",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37552281/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37552281/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38308124/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38308124/ja?country=JP",
       "features": [
-        "言葉の温度:タメ口"
+        "表現:かわいい"
       ]
     },
     {
-      "rank": 38,
-      "title": "Animation only icon かっぱとたぬき の いいうごき",
+      "rank": 20,
+      "title": "ず～っと使える♡子猫の相槌",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/36858975/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/36858975/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37925528/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/37925528/ja?country=JP",
+      "features": [
+        "主体:猫"
+      ]
+    },
+    {
+      "rank": 22,
+      "title": "Popup only icon 絵本「パンどろぼう」とびだす挨拶スタンプ",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/24139863/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/24139863/ja?country=JP",
+      "features": [
+        "主体:食べ物"
+      ]
+    },
+    {
+      "rank": 23,
+      "title": "いぬざらし①",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38340411/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38340411/ja?country=JP",
+      "features": [
+        "主体:犬"
+      ]
+    },
+    {
+      "rank": 24,
+      "title": "Popup only icon 飛び出す♩大人の誕生日&年中イベント♡",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/31243688/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/31243688/ja?country=JP",
       "features": []
     },
     {
-      "rank": 39,
+      "rank": 25,
+      "title": "ほっこり♡冬のやさしい言葉",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37811509/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/37811509/ja?country=JP",
+      "features": [
+        "言葉の温度:やさしい",
+        "心理欲求:角を立てない"
+      ]
+    },
+    {
+      "rank": 26,
+      "title": "ぱやぱやにゃん",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38215554/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38215554/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 27,
+      "title": "はむにぎり①",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/33199521/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/33199521/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 28,
+      "title": "ず～っと使える♡風呂敷子猫の基本セット",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37856769/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/37856769/ja?country=JP",
+      "features": [
+        "主体:猫"
+      ]
+    },
+    {
+      "rank": 29,
+      "title": "Animation only icon もちにゃみ3",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/33896433/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/33896433/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 30,
+      "title": "架空の神/架空のギリシャ神話",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/29460203/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/29460203/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 31,
       "title": "【冬〜春】ほっこりシマエナガ＊丁寧言葉",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
       "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38025408/LINEStorePC/main.png",
@@ -2272,69 +2272,116 @@
       ]
     },
     {
-      "rank": 40,
-      "title": "誘いを断られたくない人のスタンプ",
+      "rank": 32,
+      "title": "絵本「パンどろぼう」毎日使えるスタンプ",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37237377/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37237377/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/36666032/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/36666032/ja?country=JP",
+      "features": [
+        "主体:食べ物"
+      ]
+    },
+    {
+      "rank": 34,
+      "title": "Popup only icon とびだす★ミニチュア ダックス★正月 犬",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38272844/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38272844/ja?country=JP",
+      "features": [
+        "主体:犬"
+      ]
+    },
+    {
+      "rank": 35,
+      "title": "Animation only icon もちにゃみ",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/26601582/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/26601582/ja?country=JP",
       "features": []
     },
     {
-      "rank": 41,
-      "title": "ポンコツうさぎ。【ダジャレ】",
+      "rank": 36,
+      "title": "うさぎのホイップ♡ぬいぐるみ",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38296209/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38296209/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/36812865/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/36812865/ja?country=JP",
       "features": [
         "主体:うさぎ"
       ]
     },
     {
-      "rank": 42,
-      "title": "Animation only icon FRIC 10",
+      "rank": 37,
+      "title": "Popup only icon 飛び出す★猫猫猫の冬",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/31347664/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/31347664/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37715836/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/37715836/ja?country=JP",
+      "features": [
+        "主体:猫"
+      ]
+    },
+    {
+      "rank": 38,
+      "title": "Animation only icon ペンギンタオル【冬の気づかい】",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38056422/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38056422/ja?country=JP",
+      "features": [
+        "主体:鳥",
+        "人格:世話焼き"
+      ]
+    },
+    {
+      "rank": 39,
+      "title": "冬のシマエナガ♪",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38122472/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38122472/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 40,
+      "title": "ぶたたの年末年始",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38314912/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38314912/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 41,
+      "title": "Animation only icon FRIC 29",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37281549/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/37281549/ja?country=JP",
       "features": []
     },
     {
       "rank": 43,
-      "title": "冬の挨拶✳︎省スペース✳︎シンプルスタンプ",
+      "title": "Animation only icon 動く★黒猫ねろまる",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38211405/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38211405/ja?country=JP",
-      "features": []
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/36613908/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/36613908/ja?country=JP",
+      "features": [
+        "主体:猫"
+      ]
     },
     {
       "rank": 44,
-      "title": "ほっこり♡冬のやさしい言葉",
+      "title": "毎日使える♡癒しの年末年始スタンプ",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37811509/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37811509/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38258037/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38258037/ja?country=JP",
       "features": [
         "言葉の温度:やさしい",
-        "心理欲求:角を立てない"
+        "心理欲求:労う"
       ]
     },
     {
       "rank": 45,
-      "title": "小生意気な鳥",
+      "title": "Animation only icon FRIC 28",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/30720240/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/30720240/ja?country=JP",
-      "features": [
-        "主体:鳥"
-      ]
-    },
-    {
-      "rank": 46,
-      "title": "Popup only icon 飛び出す♩冬&年賀♡ふわちゃん【再販】",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37719783/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37719783/ja?country=JP",
-      "features": [
-        "表現:かわいい"
-      ]
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/36497471/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/36497471/ja?country=JP",
+      "features": []
     }
   ]
 }
