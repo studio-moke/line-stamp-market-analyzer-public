@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T18:16:02.565Z",
+  "generatedAt": "2026-12-28T18:18:00.161Z",
   "analysisVersion": 3,
   "metrics": {
     "取得": 108,
-    "分析採用": 92,
-    "除外": 16,
+    "分析採用": 93,
+    "除外": 15,
     "特徴量": 19,
-    "共起パターン": 12,
+    "共起パターン": 13,
     "企画候補": 1
   },
   "topAction": {
@@ -16,11 +16,11 @@
       "友人",
       "世話焼き",
       "かわいい",
-      "やさしい",
-      "うさぎ",
+      "敬語",
+      "猫",
       "照れ"
     ],
-    "score": 66,
+    "score": 63,
     "verdict": "小さく検証",
     "target": "友人向け",
     "value": "友人との会話で「角を立てない」を満たしながら、拒否を自然に送れる",
@@ -28,61 +28,61 @@
       {
         "axis": "心理欲求",
         "value": "角を立てない",
-        "strength": 40,
-        "opportunity": 73,
+        "strength": 35,
+        "opportunity": 68,
         "inferred": false
       },
       {
         "axis": "会話機能",
         "value": "拒否",
-        "strength": 13,
-        "opportunity": 49,
+        "strength": 21,
+        "opportunity": 59,
         "inferred": false
       },
       {
         "axis": "関係性",
         "value": "友人",
-        "strength": 38,
-        "opportunity": 79,
+        "strength": 34,
+        "opportunity": 74,
         "inferred": false
       },
       {
         "axis": "人格",
         "value": "世話焼き",
-        "strength": 32,
-        "opportunity": 72,
+        "strength": 23,
+        "opportunity": 61,
         "inferred": false
       },
       {
         "axis": "表現",
         "value": "かわいい",
-        "strength": 70,
-        "opportunity": 53,
+        "strength": 57,
+        "opportunity": 62,
         "inferred": false
       },
       {
         "axis": "言葉の温度",
-        "value": "やさしい",
-        "strength": 37,
-        "opportunity": 74,
+        "value": "敬語",
+        "strength": 38,
+        "opportunity": 75,
         "inferred": false
       },
       {
         "axis": "主体",
-        "value": "うさぎ",
-        "strength": 41,
-        "opportunity": 83,
+        "value": "猫",
+        "strength": 47,
+        "opportunity": 73,
         "inferred": false
       },
       {
         "axis": "感情",
         "value": "照れ",
-        "strength": 33,
-        "opportunity": 60,
+        "strength": 35,
+        "opportunity": 63,
         "inferred": false
       }
     ],
-    "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:角を立てない。会話機能:拒否。関係性:友人。補助特徴:人格:世話焼き、表現:かわいい、言葉の温度:やさしい、主体:うさぎ、感情:照れ。市場スコア:66。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+    "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:角を立てない。会話機能:拒否。関係性:友人。補助特徴:人格:世話焼き、表現:かわいい、言葉の温度:敬語、主体:猫、感情:照れ。市場スコア:63。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
   },
   "plans": [
     {
@@ -92,11 +92,11 @@
         "友人",
         "世話焼き",
         "かわいい",
-        "やさしい",
-        "うさぎ",
+        "敬語",
+        "猫",
         "照れ"
       ],
-      "score": 66,
+      "score": 63,
       "verdict": "小さく検証",
       "target": "友人向け",
       "value": "友人との会話で「角を立てない」を満たしながら、拒否を自然に送れる",
@@ -104,61 +104,61 @@
         {
           "axis": "心理欲求",
           "value": "角を立てない",
-          "strength": 40,
-          "opportunity": 73,
+          "strength": 35,
+          "opportunity": 68,
           "inferred": false
         },
         {
           "axis": "会話機能",
           "value": "拒否",
-          "strength": 13,
-          "opportunity": 49,
+          "strength": 21,
+          "opportunity": 59,
           "inferred": false
         },
         {
           "axis": "関係性",
           "value": "友人",
-          "strength": 38,
-          "opportunity": 79,
+          "strength": 34,
+          "opportunity": 74,
           "inferred": false
         },
         {
           "axis": "人格",
           "value": "世話焼き",
-          "strength": 32,
-          "opportunity": 72,
+          "strength": 23,
+          "opportunity": 61,
           "inferred": false
         },
         {
           "axis": "表現",
           "value": "かわいい",
-          "strength": 70,
-          "opportunity": 53,
+          "strength": 57,
+          "opportunity": 62,
           "inferred": false
         },
         {
           "axis": "言葉の温度",
-          "value": "やさしい",
-          "strength": 37,
-          "opportunity": 74,
+          "value": "敬語",
+          "strength": 38,
+          "opportunity": 75,
           "inferred": false
         },
         {
           "axis": "主体",
-          "value": "うさぎ",
-          "strength": 41,
-          "opportunity": 83,
+          "value": "猫",
+          "strength": 47,
+          "opportunity": 73,
           "inferred": false
         },
         {
           "axis": "感情",
           "value": "照れ",
-          "strength": 33,
-          "opportunity": 60,
+          "strength": 35,
+          "opportunity": 63,
           "inferred": false
         }
       ],
-      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:角を立てない。会話機能:拒否。関係性:友人。補助特徴:人格:世話焼き、表現:かわいい、言葉の温度:やさしい、主体:うさぎ、感情:照れ。市場スコア:66。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
+      "prompt": "日本のLINEスタンプ市場向けに、次の多次元インサイトから企画を3案作ってください。心理欲求:角を立てない。会話機能:拒否。関係性:友人。補助特徴:人格:世話焼き、表現:かわいい、言葉の温度:敬語、主体:猫、感情:照れ。市場スコア:63。単なるカテゴリ足し算ではなく、誰が誰に・どんな場面で・なぜスタンプで言いたいのかを1つの利用価値に統合してください。各案に企画タイトル、具体ターゲット、利用シーン、心理的ジョブ、キャラクター/表現ギャップ、差別化、40個の実用文言、SEOタイトル、160文字以内説明、画像生成用統一プロンプトを含めてください。"
     }
   ],
   "insights": {
@@ -170,15 +170,36 @@
           {
             "axis": "subject",
             "axisLabel": "主体",
-            "value": "うさぎ",
-            "count": 1,
+            "value": "猫",
+            "count": 5,
             "ranks": [
-              5
+              3,
+              19,
+              31,
+              50,
+              98
             ],
-            "avgRank": 5,
-            "strength": 41,
-            "competition": 20,
-            "opportunity": 83
+            "avgRank": 40,
+            "strength": 47,
+            "competition": 52,
+            "opportunity": 73
+          },
+          {
+            "axis": "subject",
+            "axisLabel": "主体",
+            "value": "食べ物",
+            "count": 5,
+            "ranks": [
+              28,
+              49,
+              69,
+              78,
+              102
+            ],
+            "avgRank": 65,
+            "strength": 38,
+            "competition": 52,
+            "opportunity": 63
           },
           {
             "axis": "subject",
@@ -186,30 +207,12 @@
             "value": "鳥",
             "count": 1,
             "ranks": [
-              6
+              22
             ],
-            "avgRank": 6,
-            "strength": 41,
+            "avgRank": 22,
+            "strength": 35,
             "competition": 20,
-            "opportunity": 83
-          },
-          {
-            "axis": "subject",
-            "axisLabel": "主体",
-            "value": "猫",
-            "count": 6,
-            "ranks": [
-              35,
-              38,
-              63,
-              89,
-              96,
-              102
-            ],
-            "avgRank": 71,
-            "strength": 41,
-            "competition": 60,
-            "opportunity": 62
+            "opportunity": 76
           },
           {
             "axis": "subject",
@@ -217,44 +220,41 @@
             "value": "くま",
             "count": 2,
             "ranks": [
-              15,
-              28
+              26,
+              69
             ],
-            "avgRank": 22,
-            "strength": 40,
+            "avgRank": 48,
+            "strength": 31,
             "competition": 28,
-            "opportunity": 78
-          },
-          {
-            "axis": "subject",
-            "axisLabel": "主体",
-            "value": "食べ物",
-            "count": 4,
-            "ranks": [
-              28,
-              45,
-              61,
-              80
-            ],
-            "avgRank": 54,
-            "strength": 38,
-            "competition": 44,
             "opportunity": 67
           },
           {
             "axis": "subject",
             "axisLabel": "主体",
-            "value": "人物",
-            "count": 3,
+            "value": "犬",
+            "count": 2,
             "ranks": [
-              49,
-              52,
-              104
+              57,
+              63
             ],
-            "avgRank": 68,
-            "strength": 28,
-            "competition": 36,
-            "opportunity": 59
+            "avgRank": 60,
+            "strength": 27,
+            "competition": 28,
+            "opportunity": 61
+          },
+          {
+            "axis": "subject",
+            "axisLabel": "主体",
+            "value": "人物",
+            "count": 2,
+            "ranks": [
+              53,
+              92
+            ],
+            "avgRank": 73,
+            "strength": 22,
+            "competition": 28,
+            "opportunity": 56
           }
         ]
       },
@@ -268,12 +268,12 @@
             "value": "友人",
             "count": 1,
             "ranks": [
-              15
+              26
             ],
-            "avgRank": 15,
-            "strength": 38,
+            "avgRank": 26,
+            "strength": 34,
             "competition": 20,
-            "opportunity": 79
+            "opportunity": 74
           }
         ]
       },
@@ -287,12 +287,12 @@
             "value": "拒否",
             "count": 1,
             "ranks": [
-              87
+              63
             ],
-            "avgRank": 87,
-            "strength": 13,
+            "avgRank": 63,
+            "strength": 21,
             "competition": 20,
-            "opportunity": 49
+            "opportunity": 59
           }
         ]
       },
@@ -307,14 +307,14 @@
             "count": 4,
             "ranks": [
               29,
-              52,
-              90,
-              104
+              43,
+              81,
+              92
             ],
-            "avgRank": 69,
-            "strength": 33,
+            "avgRank": 61,
+            "strength": 35,
             "competition": 44,
-            "opportunity": 60
+            "opportunity": 63
           }
         ]
       },
@@ -328,12 +328,12 @@
             "value": "世話焼き",
             "count": 1,
             "ranks": [
-              33
+              58
             ],
-            "avgRank": 33,
-            "strength": 32,
+            "avgRank": 58,
+            "strength": 23,
             "competition": 20,
-            "opportunity": 72
+            "opportunity": 61
           }
         ]
       },
@@ -344,29 +344,30 @@
           {
             "axis": "tone",
             "axisLabel": "言葉の温度",
-            "value": "やさしい",
+            "value": "敬語",
             "count": 2,
             "ranks": [
-              25,
-              33
+              3,
+              53
             ],
-            "avgRank": 29,
-            "strength": 37,
+            "avgRank": 28,
+            "strength": 38,
             "competition": 28,
-            "opportunity": 74
+            "opportunity": 75
           },
           {
             "axis": "tone",
             "axisLabel": "言葉の温度",
-            "value": "敬語",
-            "count": 1,
+            "value": "やさしい",
+            "count": 2,
             "ranks": [
-              49
+              34,
+              58
             ],
-            "avgRank": 49,
-            "strength": 26,
-            "competition": 20,
-            "opportunity": 65
+            "avgRank": 46,
+            "strength": 31,
+            "competition": 28,
+            "opportunity": 67
           },
           {
             "axis": "tone",
@@ -374,12 +375,12 @@
             "value": "甘い",
             "count": 1,
             "ranks": [
-              92
+              62
             ],
-            "avgRank": 92,
-            "strength": 11,
+            "avgRank": 62,
+            "strength": 21,
             "competition": 20,
-            "opportunity": 47
+            "opportunity": 59
           }
         ]
       },
@@ -391,52 +392,47 @@
             "axis": "visual",
             "axisLabel": "表現",
             "value": "かわいい",
-            "count": 11,
+            "count": 8,
             "ranks": [
-              5,
-              7,
-              21,
+              12,
+              18,
               29,
-              37,
-              52,
-              75,
-              83,
-              90,
-              94,
-              104
+              43,
+              61,
+              71,
+              81,
+              92
             ],
-            "avgRank": 54,
-            "strength": 70,
-            "competition": 100,
-            "opportunity": 53
+            "avgRank": 51,
+            "strength": 57,
+            "competition": 76,
+            "opportunity": 62
           },
           {
             "axis": "visual",
             "axisLabel": "表現",
             "value": "文字中心",
-            "count": 2,
+            "count": 1,
             "ranks": [
-              21,
-              70
+              12
             ],
-            "avgRank": 46,
-            "strength": 32,
-            "competition": 28,
-            "opportunity": 67
+            "avgRank": 12,
+            "strength": 39,
+            "competition": 20,
+            "opportunity": 80
           },
           {
             "axis": "visual",
             "axisLabel": "表現",
             "value": "無骨",
-            "count": 2,
+            "count": 1,
             "ranks": [
-              21,
-              70
+              12
             ],
-            "avgRank": 46,
-            "strength": 32,
-            "competition": 28,
-            "opportunity": 67
+            "avgRank": 12,
+            "strength": 39,
+            "competition": 20,
+            "opportunity": 80
           },
           {
             "axis": "visual",
@@ -444,12 +440,12 @@
             "value": "手描き",
             "count": 1,
             "ranks": [
-              66
+              101
             ],
-            "avgRank": 66,
-            "strength": 20,
+            "avgRank": 101,
+            "strength": 8,
             "competition": 20,
-            "opportunity": 58
+            "opportunity": 43
           }
         ]
       },
@@ -463,14 +459,14 @@
             "value": "角を立てない",
             "count": 3,
             "ranks": [
-              25,
-              33,
-              49
+              34,
+              53,
+              58
             ],
-            "avgRank": 36,
-            "strength": 40,
+            "avgRank": 48,
+            "strength": 35,
             "competition": 36,
-            "opportunity": 73
+            "opportunity": 68
           }
         ]
       }
@@ -481,16 +477,16 @@
           {
             "axis": "subject",
             "axisLabel": "主体",
-            "value": "うさぎ"
+            "value": "猫"
           },
           {
-            "axis": "visual",
-            "axisLabel": "表現",
-            "value": "かわいい"
+            "axis": "tone",
+            "axisLabel": "言葉の温度",
+            "value": "敬語"
           }
         ],
         "count": 1,
-        "avgRank": 5,
+        "avgRank": 3,
         "scarcity": 88,
         "score": 83
       },
@@ -508,9 +504,9 @@
           }
         ],
         "count": 1,
-        "avgRank": 15,
+        "avgRank": 26,
         "scarcity": 88,
-        "score": 81
+        "score": 75
       },
       {
         "parts": [
@@ -526,45 +522,9 @@
           }
         ],
         "count": 2,
-        "avgRank": 29,
+        "avgRank": 46,
         "scarcity": 76,
-        "score": 77
-      },
-      {
-        "parts": [
-          {
-            "axis": "personality",
-            "axisLabel": "人格",
-            "value": "世話焼き"
-          },
-          {
-            "axis": "tone",
-            "axisLabel": "言葉の温度",
-            "value": "やさしい"
-          }
-        ],
-        "count": 1,
-        "avgRank": 33,
-        "scarcity": 88,
-        "score": 72
-      },
-      {
-        "parts": [
-          {
-            "axis": "personality",
-            "axisLabel": "人格",
-            "value": "世話焼き"
-          },
-          {
-            "axis": "need",
-            "axisLabel": "心理欲求",
-            "value": "角を立てない"
-          }
-        ],
-        "count": 1,
-        "avgRank": 33,
-        "scarcity": 88,
-        "score": 72
+        "score": 69
       },
       {
         "parts": [
@@ -580,9 +540,9 @@
           }
         ],
         "count": 4,
-        "avgRank": 69,
+        "avgRank": 61,
         "scarcity": 52,
-        "score": 64
+        "score": 68
       },
       {
         "parts": [
@@ -598,9 +558,9 @@
           }
         ],
         "count": 1,
-        "avgRank": 49,
+        "avgRank": 53,
         "scarcity": 88,
-        "score": 64
+        "score": 62
       },
       {
         "parts": [
@@ -616,9 +576,9 @@
           }
         ],
         "count": 1,
-        "avgRank": 49,
+        "avgRank": 53,
         "scarcity": 88,
-        "score": 64
+        "score": 62
       },
       {
         "parts": [
@@ -634,34 +594,52 @@
           }
         ],
         "count": 1,
-        "avgRank": 49,
+        "avgRank": 53,
         "scarcity": 88,
-        "score": 64
+        "score": 62
       },
       {
         "parts": [
           {
-            "axis": "subject",
-            "axisLabel": "主体",
-            "value": "人物"
+            "axis": "personality",
+            "axisLabel": "人格",
+            "value": "世話焼き"
           },
           {
-            "axis": "emotion",
-            "axisLabel": "感情",
-            "value": "照れ"
+            "axis": "tone",
+            "axisLabel": "言葉の温度",
+            "value": "やさしい"
           }
         ],
-        "count": 2,
-        "avgRank": 78,
-        "scarcity": 76,
-        "score": 53
+        "count": 1,
+        "avgRank": 58,
+        "scarcity": 88,
+        "score": 59
+      },
+      {
+        "parts": [
+          {
+            "axis": "personality",
+            "axisLabel": "人格",
+            "value": "世話焼き"
+          },
+          {
+            "axis": "need",
+            "axisLabel": "心理欲求",
+            "value": "角を立てない"
+          }
+        ],
+        "count": 1,
+        "avgRank": 58,
+        "scarcity": 88,
+        "score": 59
       },
       {
         "parts": [
           {
             "axis": "subject",
             "axisLabel": "主体",
-            "value": "人物"
+            "value": "うさぎ"
           },
           {
             "axis": "visual",
@@ -669,10 +647,10 @@
             "value": "かわいい"
           }
         ],
-        "count": 2,
-        "avgRank": 78,
-        "scarcity": 76,
-        "score": 53
+        "count": 1,
+        "avgRank": 61,
+        "scarcity": 88,
+        "score": 58
       },
       {
         "parts": [
@@ -688,24 +666,73 @@
           }
         ],
         "count": 1,
-        "avgRank": 87,
+        "avgRank": 63,
         "scarcity": 88,
-        "score": 45
+        "score": 57
+      },
+      {
+        "parts": [
+          {
+            "axis": "subject",
+            "axisLabel": "主体",
+            "value": "人物"
+          },
+          {
+            "axis": "emotion",
+            "axisLabel": "感情",
+            "value": "照れ"
+          }
+        ],
+        "count": 1,
+        "avgRank": 92,
+        "scarcity": 88,
+        "score": 42
+      },
+      {
+        "parts": [
+          {
+            "axis": "subject",
+            "axisLabel": "主体",
+            "value": "人物"
+          },
+          {
+            "axis": "visual",
+            "axisLabel": "表現",
+            "value": "かわいい"
+          }
+        ],
+        "count": 1,
+        "avgRank": 92,
+        "scarcity": 88,
+        "score": 42
       }
     ],
     "marketGaps": [
       {
-        "axis": "subject",
-        "axisLabel": "主体",
-        "value": "うさぎ",
+        "axis": "visual",
+        "axisLabel": "表現",
+        "value": "文字中心",
         "count": 1,
         "ranks": [
-          5
+          12
         ],
-        "avgRank": 5,
-        "strength": 41,
+        "avgRank": 12,
+        "strength": 39,
         "competition": 20,
-        "opportunity": 83
+        "opportunity": 80
+      },
+      {
+        "axis": "visual",
+        "axisLabel": "表現",
+        "value": "無骨",
+        "count": 1,
+        "ranks": [
+          12
+        ],
+        "avgRank": 12,
+        "strength": 39,
+        "competition": 20,
+        "opportunity": 80
       },
       {
         "axis": "subject",
@@ -713,12 +740,26 @@
         "value": "鳥",
         "count": 1,
         "ranks": [
-          6
+          22
         ],
-        "avgRank": 6,
-        "strength": 41,
+        "avgRank": 22,
+        "strength": 35,
         "competition": 20,
-        "opportunity": 83
+        "opportunity": 76
+      },
+      {
+        "axis": "tone",
+        "axisLabel": "言葉の温度",
+        "value": "敬語",
+        "count": 2,
+        "ranks": [
+          3,
+          53
+        ],
+        "avgRank": 28,
+        "strength": 38,
+        "competition": 28,
+        "opportunity": 75
       },
       {
         "axis": "relation",
@@ -726,39 +767,11 @@
         "value": "友人",
         "count": 1,
         "ranks": [
-          15
+          26
         ],
-        "avgRank": 15,
-        "strength": 38,
+        "avgRank": 26,
+        "strength": 34,
         "competition": 20,
-        "opportunity": 79
-      },
-      {
-        "axis": "subject",
-        "axisLabel": "主体",
-        "value": "くま",
-        "count": 2,
-        "ranks": [
-          15,
-          28
-        ],
-        "avgRank": 22,
-        "strength": 40,
-        "competition": 28,
-        "opportunity": 78
-      },
-      {
-        "axis": "tone",
-        "axisLabel": "言葉の温度",
-        "value": "やさしい",
-        "count": 2,
-        "ranks": [
-          25,
-          33
-        ],
-        "avgRank": 29,
-        "strength": 37,
-        "competition": 28,
         "opportunity": 74
       },
       {
@@ -767,84 +780,42 @@
         "value": "角を立てない",
         "count": 3,
         "ranks": [
-          25,
-          33,
-          49
+          34,
+          53,
+          58
         ],
-        "avgRank": 36,
-        "strength": 40,
+        "avgRank": 48,
+        "strength": 35,
         "competition": 36,
-        "opportunity": 73
-      },
-      {
-        "axis": "personality",
-        "axisLabel": "人格",
-        "value": "世話焼き",
-        "count": 1,
-        "ranks": [
-          33
-        ],
-        "avgRank": 33,
-        "strength": 32,
-        "competition": 20,
-        "opportunity": 72
+        "opportunity": 68
       },
       {
         "axis": "subject",
         "axisLabel": "主体",
-        "value": "食べ物",
-        "count": 4,
-        "ranks": [
-          28,
-          45,
-          61,
-          80
-        ],
-        "avgRank": 54,
-        "strength": 38,
-        "competition": 44,
-        "opportunity": 67
-      },
-      {
-        "axis": "visual",
-        "axisLabel": "表現",
-        "value": "文字中心",
+        "value": "くま",
         "count": 2,
         "ranks": [
-          21,
-          70
+          26,
+          69
         ],
-        "avgRank": 46,
-        "strength": 32,
-        "competition": 28,
-        "opportunity": 67
-      },
-      {
-        "axis": "visual",
-        "axisLabel": "表現",
-        "value": "無骨",
-        "count": 2,
-        "ranks": [
-          21,
-          70
-        ],
-        "avgRank": 46,
-        "strength": 32,
+        "avgRank": 48,
+        "strength": 31,
         "competition": 28,
         "opportunity": 67
       },
       {
         "axis": "tone",
         "axisLabel": "言葉の温度",
-        "value": "敬語",
-        "count": 1,
+        "value": "やさしい",
+        "count": 2,
         "ranks": [
-          49
+          34,
+          58
         ],
-        "avgRank": 49,
-        "strength": 26,
-        "competition": 20,
-        "opportunity": 65
+        "avgRank": 46,
+        "strength": 31,
+        "competition": 28,
+        "opportunity": 67
       },
       {
         "axis": "emotion",
@@ -853,13 +824,53 @@
         "count": 4,
         "ranks": [
           29,
-          52,
-          90,
-          104
+          43,
+          81,
+          92
         ],
-        "avgRank": 69,
-        "strength": 33,
+        "avgRank": 61,
+        "strength": 35,
         "competition": 44,
+        "opportunity": 63
+      },
+      {
+        "axis": "subject",
+        "axisLabel": "主体",
+        "value": "犬",
+        "count": 2,
+        "ranks": [
+          57,
+          63
+        ],
+        "avgRank": 60,
+        "strength": 27,
+        "competition": 28,
+        "opportunity": 61
+      },
+      {
+        "axis": "personality",
+        "axisLabel": "人格",
+        "value": "世話焼き",
+        "count": 1,
+        "ranks": [
+          58
+        ],
+        "avgRank": 58,
+        "strength": 23,
+        "competition": 20,
+        "opportunity": 61
+      },
+      {
+        "axis": "subject",
+        "axisLabel": "主体",
+        "value": "うさぎ",
+        "count": 1,
+        "ranks": [
+          61
+        ],
+        "avgRank": 61,
+        "strength": 22,
+        "competition": 20,
         "opportunity": 60
       }
     ],
@@ -874,37 +885,95 @@
       "axis": "visual",
       "axisLabel": "表現",
       "value": "かわいい",
-      "count": 11,
+      "count": 8,
       "ranks": [
-        5,
-        7,
-        21,
+        12,
+        18,
         29,
-        37,
-        52,
-        75,
-        83,
-        90,
-        94,
-        104
+        43,
+        61,
+        71,
+        81,
+        92
       ],
-      "avgRank": 54,
-      "strength": 70,
-      "competition": 100,
-      "opportunity": 53
+      "avgRank": 51,
+      "strength": 57,
+      "competition": 76,
+      "opportunity": 62
     },
     {
       "axis": "subject",
       "axisLabel": "主体",
-      "value": "うさぎ",
+      "value": "猫",
+      "count": 5,
+      "ranks": [
+        3,
+        19,
+        31,
+        50,
+        98
+      ],
+      "avgRank": 40,
+      "strength": 47,
+      "competition": 52,
+      "opportunity": 73
+    },
+    {
+      "axis": "visual",
+      "axisLabel": "表現",
+      "value": "文字中心",
       "count": 1,
       "ranks": [
-        5
+        12
       ],
-      "avgRank": 5,
-      "strength": 41,
+      "avgRank": 12,
+      "strength": 39,
       "competition": 20,
-      "opportunity": 83
+      "opportunity": 80
+    },
+    {
+      "axis": "visual",
+      "axisLabel": "表現",
+      "value": "無骨",
+      "count": 1,
+      "ranks": [
+        12
+      ],
+      "avgRank": 12,
+      "strength": 39,
+      "competition": 20,
+      "opportunity": 80
+    },
+    {
+      "axis": "tone",
+      "axisLabel": "言葉の温度",
+      "value": "敬語",
+      "count": 2,
+      "ranks": [
+        3,
+        53
+      ],
+      "avgRank": 28,
+      "strength": 38,
+      "competition": 28,
+      "opportunity": 75
+    },
+    {
+      "axis": "subject",
+      "axisLabel": "主体",
+      "value": "食べ物",
+      "count": 5,
+      "ranks": [
+        28,
+        49,
+        69,
+        78,
+        102
+      ],
+      "avgRank": 65,
+      "strength": 38,
+      "competition": 52,
+      "opportunity": 63
     },
     {
       "axis": "subject",
@@ -912,102 +981,12 @@
       "value": "鳥",
       "count": 1,
       "ranks": [
-        6
-      ],
-      "avgRank": 6,
-      "strength": 41,
-      "competition": 20,
-      "opportunity": 83
-    },
-    {
-      "axis": "subject",
-      "axisLabel": "主体",
-      "value": "猫",
-      "count": 6,
-      "ranks": [
-        35,
-        38,
-        63,
-        89,
-        96,
-        102
-      ],
-      "avgRank": 71,
-      "strength": 41,
-      "competition": 60,
-      "opportunity": 62
-    },
-    {
-      "axis": "subject",
-      "axisLabel": "主体",
-      "value": "くま",
-      "count": 2,
-      "ranks": [
-        15,
-        28
+        22
       ],
       "avgRank": 22,
-      "strength": 40,
-      "competition": 28,
-      "opportunity": 78
-    },
-    {
-      "axis": "need",
-      "axisLabel": "心理欲求",
-      "value": "角を立てない",
-      "count": 3,
-      "ranks": [
-        25,
-        33,
-        49
-      ],
-      "avgRank": 36,
-      "strength": 40,
-      "competition": 36,
-      "opportunity": 73
-    },
-    {
-      "axis": "relation",
-      "axisLabel": "関係性",
-      "value": "友人",
-      "count": 1,
-      "ranks": [
-        15
-      ],
-      "avgRank": 15,
-      "strength": 38,
+      "strength": 35,
       "competition": 20,
-      "opportunity": 79
-    },
-    {
-      "axis": "subject",
-      "axisLabel": "主体",
-      "value": "食べ物",
-      "count": 4,
-      "ranks": [
-        28,
-        45,
-        61,
-        80
-      ],
-      "avgRank": 54,
-      "strength": 38,
-      "competition": 44,
-      "opportunity": 67
-    },
-    {
-      "axis": "tone",
-      "axisLabel": "言葉の温度",
-      "value": "やさしい",
-      "count": 2,
-      "ranks": [
-        25,
-        33
-      ],
-      "avgRank": 29,
-      "strength": 37,
-      "competition": 28,
-      "opportunity": 74
+      "opportunity": 76
     },
     {
       "axis": "emotion",
@@ -1016,42 +995,84 @@
       "count": 4,
       "ranks": [
         29,
-        52,
-        90,
-        104
+        43,
+        81,
+        92
       ],
-      "avgRank": 69,
-      "strength": 33,
+      "avgRank": 61,
+      "strength": 35,
       "competition": 44,
-      "opportunity": 60
+      "opportunity": 63
     },
     {
-      "axis": "visual",
-      "axisLabel": "表現",
-      "value": "文字中心",
+      "axis": "need",
+      "axisLabel": "心理欲求",
+      "value": "角を立てない",
+      "count": 3,
+      "ranks": [
+        34,
+        53,
+        58
+      ],
+      "avgRank": 48,
+      "strength": 35,
+      "competition": 36,
+      "opportunity": 68
+    },
+    {
+      "axis": "relation",
+      "axisLabel": "関係性",
+      "value": "友人",
+      "count": 1,
+      "ranks": [
+        26
+      ],
+      "avgRank": 26,
+      "strength": 34,
+      "competition": 20,
+      "opportunity": 74
+    },
+    {
+      "axis": "subject",
+      "axisLabel": "主体",
+      "value": "くま",
       "count": 2,
       "ranks": [
-        21,
-        70
+        26,
+        69
       ],
-      "avgRank": 46,
-      "strength": 32,
+      "avgRank": 48,
+      "strength": 31,
       "competition": 28,
       "opportunity": 67
     },
     {
-      "axis": "visual",
-      "axisLabel": "表現",
-      "value": "無骨",
+      "axis": "tone",
+      "axisLabel": "言葉の温度",
+      "value": "やさしい",
       "count": 2,
       "ranks": [
-        21,
-        70
+        34,
+        58
       ],
       "avgRank": 46,
-      "strength": 32,
+      "strength": 31,
       "competition": 28,
       "opportunity": 67
+    },
+    {
+      "axis": "subject",
+      "axisLabel": "主体",
+      "value": "犬",
+      "count": 2,
+      "ranks": [
+        57,
+        63
+      ],
+      "avgRank": 60,
+      "strength": 27,
+      "competition": 28,
+      "opportunity": 61
     },
     {
       "axis": "personality",
@@ -1059,123 +1080,44 @@
       "value": "世話焼き",
       "count": 1,
       "ranks": [
-        33
+        58
       ],
-      "avgRank": 33,
-      "strength": 32,
+      "avgRank": 58,
+      "strength": 23,
       "competition": 20,
-      "opportunity": 72
+      "opportunity": 61
     },
     {
       "axis": "subject",
       "axisLabel": "主体",
       "value": "人物",
-      "count": 3,
+      "count": 2,
       "ranks": [
-        49,
-        52,
-        104
+        53,
+        92
       ],
-      "avgRank": 68,
-      "strength": 28,
-      "competition": 36,
-      "opportunity": 59
-    },
-    {
-      "axis": "tone",
-      "axisLabel": "言葉の温度",
-      "value": "敬語",
-      "count": 1,
-      "ranks": [
-        49
-      ],
-      "avgRank": 49,
-      "strength": 26,
-      "competition": 20,
-      "opportunity": 65
+      "avgRank": 73,
+      "strength": 22,
+      "competition": 28,
+      "opportunity": 56
     },
     {
       "axis": "subject",
       "axisLabel": "主体",
-      "value": "犬",
-      "count": 3,
+      "value": "うさぎ",
+      "count": 1,
       "ranks": [
-        62,
-        87,
-        105
+        61
       ],
-      "avgRank": 85,
-      "strength": 23,
-      "competition": 36,
-      "opportunity": 52
+      "avgRank": 61,
+      "strength": 22,
+      "competition": 20,
+      "opportunity": 60
     }
   ],
   "ranking": [
     {
       "rank": 1,
-      "title": "Popup only icon ⚡️飛び出る!大人の干支ひつじ♡開運ご挨拶",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37836758/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37836758/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 2,
-      "title": "Popup only icon 大人の定番お正月・年賀状2027",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37461113/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37461113/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 3,
-      "title": "Popup only icon 飛び出す！2027大人の素敵☆年賀状【未年】",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38516739/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38516739/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 5,
-      "title": "ゆるうさぎのお正月＆年末。",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38330510/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38330510/ja?country=JP",
-      "features": [
-        "主体:うさぎ",
-        "表現:かわいい"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "『インコちゃん』毎年使える年末年始",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38941041/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38941041/ja?country=JP",
-      "features": [
-        "主体:鳥"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "はな子✿2027年もふもふ羊のお年賀と日常。",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38629146/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38629146/ja?country=JP",
-      "features": [
-        "表現:かわいい"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Animation only icon 【動く ♪】 ずっと使える 年末年始",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/29112191/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/29112191/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 9,
       "title": "Popup only icon 飛び出す♪ひつじのお正月2027",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
       "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37757826/LINEStorePC/main.png",
@@ -1183,7 +1125,34 @@
       "features": []
     },
     {
-      "rank": 11,
+      "rank": 2,
+      "title": "Popup only icon ⚡️飛び出る!大人の干支ひつじ♡開運ご挨拶",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37836758/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/37836758/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 3,
+      "title": "Animation only icon 【激動！】吾輩は猫です。26 （羊）",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/39054757/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/39054757/ja?country=JP",
+      "features": [
+        "主体:猫",
+        "言葉の温度:敬語"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Popup only icon 大人の定番お正月・年賀状2027",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37461113/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/37461113/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 7,
       "title": "Popup only icon うるせぇトリ★毎年使える飛び出すお正月",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
       "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37526213/LINEStorePC/main.png",
@@ -1191,7 +1160,15 @@
       "features": []
     },
     {
-      "rank": 12,
+      "rank": 8,
+      "title": "Popup only icon 飛び出す！2027大人の素敵☆年賀状【未年】",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38516739/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38516739/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 10,
       "title": "Popup only icon 飛び出す♪正月スタンプ2027",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
       "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37968367/LINEStorePC/main.png",
@@ -1199,7 +1176,7 @@
       "features": []
     },
     {
-      "rank": 13,
+      "rank": 11,
       "title": "Popup only icon 飛び出す♡大人の年末年始【ひつじ】",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
       "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37757824/LINEStorePC/main.png",
@@ -1207,58 +1184,7 @@
       "features": []
     },
     {
-      "rank": 15,
-      "title": "ともだちはくま(2027あけおめ)",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38181454/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38181454/ja?country=JP",
-      "features": [
-        "主体:くま",
-        "関係性:友人"
-      ]
-    },
-    {
-      "rank": 16,
-      "title": "Popup only icon 飛び出す！ほんわりシマエナガのお正月2027",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37722728/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37722728/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 17,
-      "title": "Popup only icon 【飛び出す】お正月♥大人の謹賀新年2027",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38158793/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38158793/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 18,
-      "title": "Popup only icon 開運！飛び出す黄金羊の大人年賀状 2027 未",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37395277/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37395277/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 19,
-      "title": "Popup only icon 飛び出す✨大人のあけおめ2027 [ひつじ]",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38143338/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38143338/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 20,
-      "title": "しょーちゃんの年賀状 2027",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37804289/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37804289/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 21,
+      "rank": 12,
       "title": "Popup only icon 飛び出す♡年賀状&年末年始♡ゆる筆文字",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
       "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38116573/LINEStorePC/main.png",
@@ -1270,26 +1196,43 @@
       ]
     },
     {
-      "rank": 23,
-      "title": "Popup only icon 【飛び出す】お正月♡大人の謹賀新年2027",
+      "rank": 15,
+      "title": "メリハムちゃん",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37837653/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37837653/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38459268/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38459268/ja?country=JP",
       "features": []
     },
     {
-      "rank": 25,
-      "title": "【BIG】やさしいお正月＊未年",
+      "rank": 16,
+      "title": "Animation only icon 【動く ♪】 ずっと使える 年末年始",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37934445/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37934445/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/29112191/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/29112191/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 18,
+      "title": "はな子✿2027年もふもふ羊のお年賀と日常。",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38629146/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38629146/ja?country=JP",
       "features": [
-        "言葉の温度:やさしい",
-        "心理欲求:角を立てない"
+        "表現:かわいい"
       ]
     },
     {
-      "rank": 26,
+      "rank": 19,
+      "title": "ボンレス猫 3",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38860025/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38860025/ja?country=JP",
+      "features": [
+        "主体:猫"
+      ]
+    },
+    {
+      "rank": 20,
       "title": "一生使える♡ 全十二干支の【正月/年賀状】",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
       "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37469082/LINEStorePC/main.png",
@@ -1297,21 +1240,65 @@
       "features": []
     },
     {
-      "rank": 27,
-      "title": "Animation only icon 動く！ひつじ年お正月スタンプ☆2027",
+      "rank": 21,
+      "title": "Animation only icon もちにゃみ3",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37627832/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/37627832/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/33896433/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/33896433/ja?country=JP",
       "features": []
     },
     {
-      "rank": 28,
-      "title": "Popup only icon 【飛び出す】パンダとクマ【あけおめ2027】",
+      "rank": 22,
+      "title": "『インコちゃん』毎年使える年末年始",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38298126/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38298126/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38941041/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38941041/ja?country=JP",
+      "features": [
+        "主体:鳥"
+      ]
+    },
+    {
+      "rank": 23,
+      "title": "はむにぎり②",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38445370/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38445370/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 24,
+      "title": "はむにぎり①",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/33199521/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/33199521/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 25,
+      "title": "Popup only icon 【飛び出す】お正月♥大人の謹賀新年2027",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38158793/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38158793/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 26,
+      "title": "ともだちはくま(2027あけおめ)",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38181454/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38181454/ja?country=JP",
       "features": [
         "主体:くま",
+        "関係性:友人"
+      ]
+    },
+    {
+      "rank": 28,
+      "title": "絵本「パンどろぼう」",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/20477611/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/20477611/ja?country=JP",
+      "features": [
         "主体:食べ物"
       ]
     },
@@ -1327,57 +1314,72 @@
       ]
     },
     {
+      "rank": 30,
+      "title": "モンスト 超獣神祭2027",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38758025/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38758025/ja?country=JP",
+      "features": []
+    },
+    {
       "rank": 31,
-      "title": "はむにぎり②",
+      "title": "Animation only icon 動く✿黒猫くるる",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38445370/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38445370/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 32,
-      "title": "Animation only icon もちにゃみ3",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/33896433/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/33896433/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 33,
-      "title": "年末年始＆やさしい冬の気づかいスタンプ",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/32190590/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/32190590/ja?country=JP",
-      "features": [
-        "人格:世話焼き",
-        "言葉の温度:やさしい",
-        "心理欲求:角を立てない"
-      ]
-    },
-    {
-      "rank": 34,
-      "title": "BIG♡2027みんなに使える年賀状【未年】",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38986601/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38986601/ja?country=JP",
-      "features": []
-    },
-    {
-      "rank": 35,
-      "title": "ボンレス猫 3",
-      "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38860025/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/38860025/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38952292/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38952292/ja?country=JP",
       "features": [
         "主体:猫"
       ]
     },
     {
-      "rank": 36,
-      "title": "はむにぎり①",
+      "rank": 32,
+      "title": "うるせぇトリたちのお正月★羊年",
       "creator": "LINE STORE（作者情報は商品ページで補完）",
-      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/33199521/LINEStorePC/main.png",
-      "url": "https://store.line.me/stickershop/product/33199521/ja?country=JP",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/38402758/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/38402758/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 34,
+      "title": "【BIG】やさしいお正月＊未年",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37934445/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/37934445/ja?country=JP",
+      "features": [
+        "言葉の温度:やさしい",
+        "心理欲求:角を立てない"
+      ]
+    },
+    {
+      "rank": 35,
+      "title": "Animation only icon ひつじ★お正月の動くスタンプ",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/39051376/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/39051376/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 37,
+      "title": "Popup only icon 開運！飛び出す黄金羊の大人年賀状 2027 未",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/37395277/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/37395277/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 39,
+      "title": "オレ様キングダム１",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/39068176/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/39068176/ja?country=JP",
+      "features": []
+    },
+    {
+      "rank": 42,
+      "title": "Animation only icon もちにゃみ",
+      "creator": "LINE STORE（作者情報は商品ページで補完）",
+      "imageUrl": "https://stickershop.line-scdn.net/stickershop/v1/product/26601582/LINEStorePC/main.png",
+      "url": "https://store.line.me/stickershop/product/26601582/ja?country=JP",
       "features": []
     }
   ]
